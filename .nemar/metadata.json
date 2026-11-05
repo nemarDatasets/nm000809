@@ -1,0 +1,102 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Liu, Guangfang": {
+      "orcid": "0009-0008-8346-7445"
+    },
+    "Zhou, Xin": {
+      "orcid": "0000-0001-9825-5244"
+    },
+    "Hu, Zhenyan": {
+      "orcid": "0000-0002-2887-7141"
+    },
+    "Liu, Yidi": {
+      "orcid": "0009-0008-8346-7445"
+    },
+    "Huo, Endi": {},
+    "Bortfeld, Heather": {
+      "orcid": "0000-0002-3545-5449"
+    },
+    "Dong, Qi": {
+      "orcid": "0009-0001-1596-0384"
+    },
+    "Chen, Chunhui": {},
+    "Liu, Haihong": {
+      "orcid": "0000-0003-4682-5115"
+    },
+    "Niu, Haijing": {
+      "orcid": "0000-0002-3887-1966",
+      "affiliations": [
+        {
+          "name": "Beijing Normal University",
+          "identifier": "https://ror.org/022k4wk35",
+          "scheme": "ROR"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5061/dryad.8kprr4z0t",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1126/sciadv.adx1327",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000809",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000809",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "fNIRS and demographic data for 3- to 9-month infants with congenital sensorineural hearing loss",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "727 MB (111 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "Resting-state functional near-infrared spectroscopy (fNIRS) recordings from 110 infants aged 3 to 9 months, comprising infants with congenital sensorineural hearing loss and age- and gender-matched typically developing infants. The data were collected to examine how an initial lack of auditory exposure affects the development of functional brain network lateralization. This BIDS-NIRS copy provides SNIRF files with raw continuous-wave intensity at 760 and 850 nm.",
+  "methods_description": "Resting-state fNIRS was acquired with continuous-wave measurements at two wavelengths (760 and 850 nm) using a 2D probe layout. Original Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling or rescaling. The data contain no event markers.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "Hearing Loss, Sensorineural",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D006319"
+    },
+    {
+      "term": "infant development"
+    },
+    {
+      "term": "resting state"
+    },
+    {
+      "term": "functional lateralization"
+    },
+    {
+      "term": "brain network asymmetry"
+    }
+  ],
+  "source_hash": "9bcaab2585f7e57fe00cfe880bf418261bd803b91dfddc3800b3e08e3548a2f1"
+}
