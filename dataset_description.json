@@ -23,7 +23,7 @@
   "GeneratedBy": [
     {
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
-      "Version": "7c18783a3b",
+      "Version": "ca02b73ce3",
       "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
       "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
     }
@@ -34,5 +34,6 @@
       "URL": "https://datadryad.org/dataset/doi:10.5061/dryad.8kprr4z0t"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1126/sciadv.adx1327)."
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1126/sciadv.adx1327).",
+  "DatasetVersion": "1.0.1"
 }

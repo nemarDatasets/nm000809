@@ -42,6 +42,10 @@ Auditory exposure plays a crucial role in shaping brain development, but little 
 - Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
 - Notes from the readers: Homer .nirs MATLAB v5; Homer .nirs MATLAB v7.3; aux channels in the source (.nirs aux) are not converted; optode positions without a stated unit in the source file are not converted; procResult (processed output) in the source is not converted.
 
+## Known issues
+
+- Raw light intensity as released contains zero or negative samples in 55 of 110 runs (211 of 14080 channel recordings; 0.44% of all samples). Light intensity is positive, so these are dark or disconnected channels, or values from which the device or export subtracted an offset; the release does not say which. The values are kept as released, so a logarithmic optical-density conversion is undefined for these samples.
+
 ## Optode positions
 
 - Positions stored in the source files were kept as they are (dimensions seen: [0, 2]). The coordinate frame is not stated in the files, so coordsystem.json says Other.
@@ -59,4 +63,3 @@ Auditory exposure plays a crucial role in shaping brain development, but little 
 - 8 SNHL files (sub05, sub12, sub22, sub27, sub29, sub34, sub35, sub37) are MATLAB v7.3 (HDF5) .nirs; the others MATLAB v5.
 - all files store the same 2-D probe layout (SD.SrcPos/DetPos, z = 0); only the 18 files with SD.SpatialUnit keep it in optodes.tsv, the other 92 have n/a coordinates.
 - source fields sigQua, ml (all files) and tIncMan, procInput, userdata, SD.MeasListAct/snr/sci (TD files) are not converted.
-
