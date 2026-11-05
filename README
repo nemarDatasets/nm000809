@@ -1,0 +1,62 @@
+# fNIRS and demographic data for 3- to 9-month infants with congenital sensorineural hearing loss
+
+Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+
+## Original description (repository metadata, shortened)
+
+Auditory exposure plays a crucial role in shaping brain development, but little is known about whether and how an initial lack of auditory exposure might disrupt the development of functional network lateralization. We addressed this issue by acquiring functional near infrared spectroscopy data [...]
+
+## Source
+
+- Repository: dryad (dryad:10.5061/dryad.8kprr4z0t)
+- Dataset DOI: https://doi.org/10.5061/dryad.8kprr4z0t
+- URL: https://datadryad.org/dataset/doi:10.5061/dryad.8kprr4z0t
+- Creators (repository metadata): Liu, Guangfang; Zhou, Xin; Hu, Zhenyan; Liu, Yidi; Huo, Endi; Bortfeld, Heather; Dong, Qi; Chen, Chunhui; Liu, Haihong; Niu, Haijing
+- Publication year: 2025
+- Licence stated by the source: CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/legalcode)
+- Associated paper: doi:10.1126/sciadv.adx1327 (Developmental alterations in brain network asymmetry in 3- to 9-month infants with congenital sensorineural hearing loss) [paper link (confirmed, repo;reverse;title)]
+
+## Contents of this copy
+
+- Recordings converted: 110 of 110 selected (nirs files in the release); subjects: 110; total duration: 19.507 h.
+- fNIRS recording files found by the census, by format: {'nirs': 110}. Only the nirs files were converted.
+- Other files in the release, not converted (file type: count, from the census inventory): {'png': 4, 'xlsx': 1, 'py': 1, 'ds_store': 1}. They stay available from the source repository.
+- Tasks (BIDS task labels): rest.
+- Wavelengths (census, nm): 760; 850.
+- Signal type (census): Hb concentration (Homer procResult/dc); raw CW intensity (Homer .nirs d).
+- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 14080}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
+
+## Participants
+
+- participants.tsv lists the 110 converted subjects. Columns group come from the source participants.tsv or the recording file headers (110 subjects).
+- Paper text on participants (scope as stated in the paper, which may cover a subgroup or a larger sample than this release): "Fifty-two congenital SNHL infants aged 3 to 9 months and 60 age- and gender-matched TD infants participated in this study."
+- Paper text on age range (scope as stated in the paper, which may cover a subgroup or a larger sample than this release): "We addressed this issue by acquiring functional near-infrared spectroscopy data from infants aged 3 to 9 months with congenital sensorineural hearing loss (SNHL"
+- Census value, population: clinical: hearing loss (source: metadata text).
+
+## Conversion
+
+- Homer .nirs files (MATLAB) were written to SNIRF 1.1: raw intensity `d` -> dataTimeSeries (dataType 1), `t` -> time, SD.MeasList -> measurementList, SD.Lambda -> wavelengths, SD.SrcPos/DetPos -> probe positions when non-zero, `s` onsets -> stim groups (CondNames when present). Durations are not stored in Homer `s`, so events.tsv duration is n/a.
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
+- 110 of 110 converted files open with mne.io.read_raw_snirf (MNE-Python).
+- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
+- Notes from the readers: Homer .nirs MATLAB v5; Homer .nirs MATLAB v7.3; aux channels in the source (.nirs aux) are not converted; optode positions without a stated unit in the source file are not converted; procResult (processed output) in the source is not converted.
+
+## Optode positions
+
+- Positions stored in the source files were kept as they are (dimensions seen: [0, 2]). The coordinate frame is not stated in the files, so coordsystem.json says Other.
+- Census position class: (c) 2D layout only.
+
+## Events
+
+- 0 events over all runs.
+- The fNIRS files of this release carry no event markers.
+
+## Known gaps
+
+- task label 'rest' from the associated paper (doi:10.1126/sciadv.adx1327, abstract: 'Resting-state fNIRS imaging data were acquired'); the source files carry no stimulus markers.
+- sub_info.xlsx (group, age range in months, ABR threshold) is not merged into participants.tsv (xlsx table); group comes from the archive name.
+- 8 SNHL files (sub05, sub12, sub22, sub27, sub29, sub34, sub35, sub37) are MATLAB v7.3 (HDF5) .nirs; the others MATLAB v5.
+- all files store the same 2-D probe layout (SD.SrcPos/DetPos, z = 0); only the 18 files with SD.SpatialUnit keep it in optodes.tsv, the other 92 have n/a coordinates.
+- source fields sigQua, ml (all files) and tIncMan, procInput, userdata, SD.MeasListAct/snr/sci (TD files) are not converted.
+

@@ -1,0 +1,38 @@
+{
+  "Name": "fNIRS and demographic data for 3- to 9-month infants with congenital sensorineural hearing loss",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC0-1.0",
+  "Authors": [
+    "Liu, Guangfang",
+    "Zhou, Xin",
+    "Hu, Zhenyan",
+    "Liu, Yidi",
+    "Huo, Endi",
+    "Bortfeld, Heather",
+    "Dong, Qi",
+    "Chen, Chunhui",
+    "Liu, Haihong",
+    "Niu, Haijing"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.5061/dryad.8kprr4z0t",
+    "https://datadryad.org/dataset/doi:10.5061/dryad.8kprr4z0t",
+    "https://doi.org/10.1126/sciadv.adx1327"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "7c18783a3b",
+      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
+      "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "doi:10.5061/dryad.8kprr4z0t",
+      "URL": "https://datadryad.org/dataset/doi:10.5061/dryad.8kprr4z0t"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1126/sciadv.adx1327)."
+}
