@@ -1,0 +1,9 @@
+Paper: Developmental alterations in brain network asymmetry in 3- to 9-month infants with congenital sensorineural hearing loss
+DOI: https://doi.org/10.1126/sciadv.adx1327
+Journal / year: Science Advances 2025
+File: 10.1126_sciadv.adx1327.pdf (sha256 2a7bee0598ac2db00f7cfd2608c228d749f2531f5269b984914eaac9f6525d39, 1682545 bytes)
+Downloaded from: https://github.com/elifesciences/enhanced-preprints-data/raw/master/data/88995/v1/88995-v1.pdf (final URL https://raw.githubusercontent.com/elifesciences/enhanced-preprints-data/master/data/88995/v1/88995-v1.pdf)
+Version: acceptedVersion
+Licence: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.
+Source of the licence statement: OpenAlex work https://openalex.org/W4415221119 location https://doi.org/10.7554/elife.88995 field "license" = 'cc-by'; retrieved 2026-11-05T11:13:08Z.
+The PDF is included unchanged. Please cite the paper; the licence terms above apply to this file.

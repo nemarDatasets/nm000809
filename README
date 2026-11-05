@@ -1,4 +1,4 @@
-# fNIRS and demographic data for 3- to 9-month infants with congenital sensorineural hearing loss
+# fNIRS in 3- to 9-month-old infants with congenital sensorineural hearing loss (Liu et al. 2025)
 
 Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
 
@@ -63,3 +63,11 @@ Auditory exposure plays a crucial role in shaping brain development, but little 
 - 8 SNHL files (sub05, sub12, sub22, sub27, sub29, sub34, sub35, sub37) are MATLAB v7.3 (HDF5) .nirs; the others MATLAB v5.
 - all files store the same 2-D probe layout (SD.SrcPos/DetPos, z = 0); only the 18 files with SD.SpatialUnit keep it in optodes.tsv, the other 92 have n/a coordinates.
 - source fields sigQua, ml (all files) and tIncMan, procInput, userdata, SD.MeasListAct/snr/sci (TD files) are not converted.
+
+## Source data, code and quality checks (version 1.0.2)
+
+- sourcedata/dryad_10.5061_dryad.8kprr4z0t/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
+- code/qc/: unit check OK (raw (note): 5% of channels have non-positive samples, 2% a median <= 0 (dark / disconnected channels or a device offset; most channels positive)); channel layout CONSISTENT, 11 outlier recordings.
+- sourcedata/paper/10.1126_sciadv.adx1327.pdf: open-access PDF of the paper (CC-BY).
