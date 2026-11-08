@@ -35,5 +35,8 @@
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1126/sciadv.adx1327).",
-  "DatasetVersion": "1.0.1"
+  "DatasetVersion": "1.0.1",
+  "EthicsApprovals": [
+    "approved by the Institutional Review Board of Beijing Children’s Hospital, Capital Medical University and the Institutional Review Board of State Key Laboratory of Cognitive Neuroscience and Learning, Beijing Normal University"
+  ]
 }

@@ -5,5 +5,8 @@
   "NIRSSourceOptodeCount": 24,
   "NIRSDetectorOptodeCount": 18,
   "RecordingDuration": 621.1,
-  "RecordingType": "continuous"
+  "RecordingType": "continuous",
+  "Manufacturer": "Huichuang",
+  "ManufacturersModelName": "NirSmart",
+  "NIRSPlacementScheme": "montage relative to the 10-20 system, over frontal, temporal, parietal (see README)"
 }
