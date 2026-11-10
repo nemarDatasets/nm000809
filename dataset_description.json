@@ -38,5 +38,9 @@
   "DatasetVersion": "1.0.1",
   "EthicsApprovals": [
     "approved by the Institutional Review Board of Beijing Children’s Hospital, Capital Medical University and the Institutional Review Board of State Key Laboratory of Cognitive Neuroscience and Learning, Beijing Normal University"
+  ],
+  "Funding": [
+    "Ministry of Science and Technology of the People's Republic of China, 2021ZD0200500",
+    "Ministry of Science and Technology of the People's Republic of China, 2023YFF1203504"
   ]
 }
