@@ -1,3 +1,6 @@
+1.0.5
+  - README Known issues: the source-detector distances given by the optode positions stored in the SNIRF files, and their effect on a Beer-Lambert conversion (observed scale stated; positions, units and signals unchanged).
+
 1.0.4
   - Track 2 enrichment (Bruno 2026-11-09), missing values only: nothing already in the deposit was changed.
   - dataset_description.json: Funding added (2 entries), copied verbatim (funder and award) from the DataCite record of the source dataset (doi:10.5061/dryad.8kprr4z0t).
