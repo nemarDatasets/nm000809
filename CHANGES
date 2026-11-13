@@ -1,3 +1,6 @@
+1.0.6
+  - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
+
 1.0.5
   - README Known issues: the source-detector distances given by the optode positions stored in the SNIRF files, and their effect on a Beer-Lambert conversion (observed scale stated; positions, units and signals unchanged).
 

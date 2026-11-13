@@ -2,7 +2,7 @@
 
 - Paper: Guangfang Liu (first author) (2025). Developmental alterations in brain network asymmetry in 3- to 9-month infants with congenital sensorineural hearing loss. Science Advances. https://doi.org/10.1126/sciadv.adx1327
 - Association: confirmed (data statement: Dryad 10.5061/dryad.8kprr4z0t 'fNIRS and demographic data for 3- to 9-month infants with congenital SNHL' (same study, same authors) / deposit R [...]; N: 55 SNHL + 60 TD infants in the fetched eLife preprint text (the Science Advances version, per the deposit README, has 52 SNHL) / deposit 110 sub-* folders (T [...]; task: about 11 min of resting-state recording during sleep / deposit TaskName rest; device: NirSmart (Hui Chuang), 10 Hz, 760/850 nm, 24 sources x 16 detectors, 64 channels, 3 cm / deposit atlas Huichuang NirSmart; 10 Hz; 24 sources, 18 detecto [...]; authors: Guangfang Liu (first author), Niu lab, Beijing Normal University / deposit Authors: Liu, Zhou, Hu, Liu, Huo, Bortfeld, Dong, Chen, Liu, Niu).
-- Match made by the facts lane against commit d28931cf0272adf3b5f97556ffc612b21416e84f; written into the deposit by the paperenrich writer lane (subagent 9150a19c).
+- Checked against commit d28931cf0272 of this dataset.
 - Licence of the copy used: CC-BY.
 - Quotes are verbatim from the paper/report; quotes that the privacy screen flags are withheld (source/page kept).
 - Verdicts: agree = same value; fill = stated by the paper/report, missing in the deposit; disagree = different value (the data are kept; see README Known issues).
