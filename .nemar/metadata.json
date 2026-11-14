@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "fNIRS in 3- to 9-month-old infants with congenital sensorineural hearing loss (Liu et al. 2025)",
-  "description": "Resting-state functional near-infrared spectroscopy (fNIRS) recordings from 110 infants aged 3 to 9 months, including infants with congenital sensorineural hearing loss and age- and gender-matched typically developing controls. The dataset was collected to examine how an initial lack of auditory exposure affects the development of functional brain network lateralization. It is a BIDS-NIRS (SNIRF) conversion of the public Dryad release, with raw continuous-wave intensity at 760 and 850 nm.",
-  "methods_description": "About 11 minutes of resting-state fNIRS were recorded per infant during sleep with a NirSmart system (10 Hz, 760/850 nm wavelengths). The original Homer .nirs files were converted to SNIRF without filtering, resampling or rescaling.",
+  "title": "Resting-state fNIRS during sleep in infants with and without congenital sensorineural hearing loss (Liu et al. 2025)",
+  "description": "Resting-state functional near-infrared spectroscopy (fNIRS) recordings acquired during sleep from 3- to 9-month-old infants with congenital sensorineural hearing loss and age- and gender-matched typically developing infants. The dataset was collected to examine how an initial lack of auditory exposure affects the development of functional brain network lateralization. It contains 110 recordings in BIDS-NIRS (SNIRF) format with two wavelengths (760 and 850 nm).",
+  "methods_description": "Resting-state continuous-wave fNIRS was recorded at 760 and 850 nm while infants slept. Original Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling or rescaling. The protocol was approved by the institutional review boards of Beijing Children's Hospital and Beijing Normal University.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -46,21 +46,24 @@
       "term": "fNIRS"
     },
     {
-      "term": "Infant"
+      "term": "resting state"
+    },
+    {
+      "term": "infant"
+    },
+    {
+      "term": "sensorineural hearing loss"
+    },
+    {
+      "term": "brain network asymmetry"
+    },
+    {
+      "term": "sleep"
     },
     {
       "term": "Hearing Loss, Sensorineural",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D006319"
-    },
-    {
-      "term": "resting state"
-    },
-    {
-      "term": "brain network lateralization"
-    },
-    {
-      "term": "auditory deprivation"
     }
   ],
   "related_identifiers": [
@@ -85,6 +88,16 @@
       "relation_type": "IsDescribedBy"
     }
   ],
+  "funding_references": [
+    {
+      "funder_name": "Ministry of Science and Technology of the People's Republic of China",
+      "award_number": "2021ZD0200500"
+    },
+    {
+      "funder_name": "Ministry of Science and Technology of the People's Republic of China",
+      "award_number": "2023YFF1203504"
+    }
+  ],
   "resource_type_general": "Dataset",
   "resource_type_specific": "fNIRS Dataset",
   "modalities": [
@@ -106,15 +119,5 @@
     ".xlsx",
     ".zip"
   ],
-  "funding_references": [
-    {
-      "funder_name": "Ministry of Science and Technology of the People's Republic of China",
-      "award_number": "2021ZD0200500"
-    },
-    {
-      "funder_name": "Ministry of Science and Technology of the People's Republic of China",
-      "award_number": "2023YFF1203504"
-    }
-  ],
-  "source_hash": "4e55525e0a994aad965e7ab5d379d3d9aa830a07d2c2cdf64b6868071cd586d7"
+  "source_hash": "cf3e90574b566f7ba86432753ec131db494708523d36e58bcfe1e33117193435"
 }
