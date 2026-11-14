@@ -1,4 +1,6 @@
-# fNIRS in 3- to 9-month-old infants with congenital sensorineural hearing loss (Liu et al. 2025)
+# Resting-state fNIRS during sleep in infants with and without congenital sensorineural hearing loss (Liu et al. 2025)
+
+[![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1126%2Fsciadv.adx1327-blue)](https://doi.org/10.1126/sciadv.adx1327)
 
 Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
 
