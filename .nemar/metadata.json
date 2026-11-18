@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Resting-state fNIRS during sleep in infants with and without congenital sensorineural hearing loss (Liu et al. 2025)",
-  "description": "Resting-state functional near-infrared spectroscopy (fNIRS) recordings acquired during sleep from 3- to 9-month-old infants with congenital sensorineural hearing loss and age- and gender-matched typically developing infants. The dataset was collected to examine how an initial lack of auditory exposure affects the development of functional brain network lateralization. It contains 110 recordings in BIDS-NIRS (SNIRF) format with two wavelengths (760 and 850 nm).",
-  "methods_description": "Resting-state continuous-wave fNIRS was recorded at 760 and 850 nm while infants slept. Original Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling or rescaling. The protocol was approved by the institutional review boards of Beijing Children's Hospital and Beijing Normal University.",
+  "description": "Resting-state functional near-infrared spectroscopy (fNIRS) recordings acquired during sleep from 110 infants aged 3 to 9 months, including infants with congenital sensorineural hearing loss (SNHL) and typically developing (TD) controls. The dataset was collected to examine how an initial lack of auditory exposure affects the development of functional brain network lateralization. Data are provided in BIDS-NIRS (SNIRF) format, converted from the public Dryad release. Note on participant counts: this release holds 110 subjects (50 SNHL and 60 TD, per the deposit). The associated paper reports different numbers (52 SNHL and 60 TD in one passage, 115 total in another, with other passages giving 112 or 105), and the data are kept as released.",
+  "methods_description": "Resting-state fNIRS data were recorded with two wavelengths (760 and 850 nm) while infants slept. Original Homer .nirs files containing raw continuous-wave intensity were converted to SNIRF 1.1 and organized in BIDS without filtering, resampling, or rescaling.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -52,13 +52,19 @@
       "term": "infant"
     },
     {
-      "term": "sensorineural hearing loss"
+      "term": "congenital sensorineural hearing loss"
     },
     {
-      "term": "brain network asymmetry"
+      "term": "brain network lateralization"
     },
     {
       "term": "sleep"
+    },
+    {
+      "term": "near-infrared spectroscopy"
+    },
+    {
+      "term": "functional connectivity"
     },
     {
       "term": "Hearing Loss, Sensorineural",
@@ -119,5 +125,5 @@
     ".xlsx",
     ".zip"
   ],
-  "source_hash": "cf3e90574b566f7ba86432753ec131db494708523d36e58bcfe1e33117193435"
+  "source_hash": "4eb917e4e83dc655d7349e4c8ef06a5592a084aae4dbe82320e99f92d5e96dbf"
 }
