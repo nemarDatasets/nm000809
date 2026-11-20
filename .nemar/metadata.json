@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Resting-state fNIRS during sleep in infants with and without congenital sensorineural hearing loss (Liu et al. 2025)",
-  "description": "Resting-state functional near-infrared spectroscopy (fNIRS) recordings acquired during sleep from 110 infants aged 3 to 9 months, including infants with congenital sensorineural hearing loss (SNHL) and age- and gender-matched typically developing infants. The data were collected to study how an initial lack of auditory exposure affects the development of functional network lateralization. They are provided in BIDS-NIRS format (SNIRF), converted from the public Dryad release.",
-  "methods_description": "Resting-state fNIRS data were recorded with continuous-wave instrumentation at 760 and 850 nm while infants slept. Original Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling, or rescaling of the signal. The recordings contain no event markers.",
+  "title": "fNIRS and demographic data for 3- to 9-month infants with congenital sensorineural hearing loss",
+  "description": "Resting-state functional near-infrared spectroscopy (fNIRS) recordings acquired during sleep from 3- to 9-month-old infants with congenital sensorineural hearing loss and age- and gender-matched typically developing infants. The dataset was collected to examine how an initial lack of auditory exposure affects the development of functional brain network lateralization. It contains 110 recordings in BIDS-NIRS (SNIRF) format at 760 and 850 nm, with group and demographic information.",
+  "methods_description": "Resting-state continuous-wave fNIRS data were recorded at 760 and 850 nm from infants during sleep. Original Homer .nirs files were converted to SNIRF 1.1 and organized in BIDS-NIRS without filtering or resampling of the signals.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -49,23 +49,16 @@
       "term": "resting state"
     },
     {
-      "term": "infants"
+      "term": "infant"
     },
     {
       "term": "congenital sensorineural hearing loss"
     },
     {
-      "term": "functional network lateralization"
+      "term": "brain network lateralization"
     },
     {
-      "term": "Hearing Loss, Sensorineural",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D006319"
-    },
-    {
-      "term": "Sleep",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
+      "term": "brain development"
     }
   ],
   "related_identifiers": [
@@ -119,7 +112,8 @@
     ".tsv",
     ".txt",
     ".xlsx",
+    ".yml",
     ".zip"
   ],
-  "source_hash": "fcbc5cf8c825f99902e1f0b8c26da43a9ad4a907cd81a709a6d4f39e8d7ef5cf"
+  "source_hash": "eeea686407e662fc58e2a4b9fd5eb0c5c786c81b58fcb0a604aaa9385c946225"
 }
