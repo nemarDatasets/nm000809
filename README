@@ -41,7 +41,7 @@ Auditory exposure plays a crucial role in shaping brain development, but little 
 - Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
 - 110 of 110 converted files open with mne.io.read_raw_snirf (MNE-Python).
-- Notes from the readers: Homer .nirs MATLAB v5; Homer .nirs MATLAB v7.3; aux channels in the source (.nirs aux) are not converted; optode positions without a stated unit in the source file are not converted; procResult (processed output) in the source is not converted.
+- Notes from the readers: Homer .nirs MATLAB v5; Homer .nirs MATLAB v7.3; aux channels in the source (.nirs aux) are not converted; optode positions taken from SD.SrcPos/DetPos (see Optode positions); procResult (processed output) in the source is not converted.
 
 ## Known issues
 
@@ -52,8 +52,11 @@ Auditory exposure plays a crucial role in shaping brain development, but little 
 
 ## Optode positions
 
-- Positions stored in the source files were kept as they are (dimensions seen: [0, 2]). The coordinate frame is not stated in the files, so coordsystem.json says Other.
-- Census position class: (c) 2D layout only.
+- The recording files now carry optode positions (SNIRF probe/sourcePos2D and detectorPos2D, millimetres) and optodes.tsv lists the same coordinates (z is n/a).
+- Source: SD.SrcPos and SD.DetPos of the Homer .nirs files of the release (the per-participant .nirs files). All 110 files hold the same layout (24 sources, 18 detectors).
+- These are 2D probe-plane layout coordinates (every z is 0); they describe the arrangement of the optodes on the probe holder, not positions on the head. No head coordinate frame is stated; coordsystem.json says Other.
+- Unit: SD.SpatialUnit is absent in 92 files and says 'mm' in 18 files. The publication of the dataset (doi:10.1126/sciadv.adx1327) states that sources and detectors interlace "at the nearest distance of 3 cm"; the stored nearest spacing is 3.0, so the values are centimetres and the 'mm' label carried by some source files is not correct.
+- Source-detector distances computed from these positions: 29.2-30.0 mm (median 30.0 mm) over the 64 measured source-detector pairs.
 
 ## Events
 

@@ -45,3 +45,5 @@
   - README: new Known issues section (zero or negative raw-intensity samples counted, kept as released); data unchanged
 1.0.0
   - Initial private deposit.
+2026-11-28
+  - Optode positions added from SD.SrcPos/SD.DetPos of the release's Homer .nirs files (2D probe-plane layout, mm; unit established from the publication): SNIRF probe/sourcePos2D and detectorPos2D, optodes.tsv, coordsystem.json. Signal data, time, measurement lists and events are unchanged (verified by content hash).

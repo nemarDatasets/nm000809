@@ -1,5 +1,5 @@
 {
   "NIRSCoordinateSystem": "Other",
-  "NIRSCoordinateUnits": "n/a",
-  "NIRSCoordinateSystemDescription": "Only a flat 2-D probe layout (x, y; z absent or 0) is stored in the source file; z is n/a. These are layout coordinates, not anatomical positions, so no unit is given."
+  "NIRSCoordinateUnits": "mm",
+  "NIRSCoordinateSystemDescription": "Optode positions from SD.SrcPos / SD.DetPos of the Homer .nirs files of the source release: 2D probe-plane layout coordinates (every z is 0); they describe the arrangement of the optodes on the probe holder, not positions on the head. SD.SpatialUnit is absent in 92 files and says 'mm' in 18 files. The publication of the dataset (doi:10.1126/sciadv.adx1327) states that sources and detectors interlace \"at the nearest distance of 3 cm\"; the stored nearest spacing is 3.0, so the values are centimetres and the 'mm' label carried by some source files is not correct. Written here in millimetres. No head coordinate frame is stated, so the system is Other."
 }
