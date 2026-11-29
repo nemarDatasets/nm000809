@@ -35,7 +35,7 @@
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1126/sciadv.adx1327).",
-  "DatasetVersion": "1.0.1",
+  "DatasetVersion": "1.0.13",
   "EthicsApprovals": [
     "approved by the Institutional Review Board of Beijing Children’s Hospital, Capital Medical University and the Institutional Review Board of State Key Laboratory of Cognitive Neuroscience and Learning, Beijing Normal University"
   ],
@@ -43,5 +43,5 @@
     "Ministry of Science and Technology of the People's Republic of China, 2021ZD0200500",
     "Ministry of Science and Technology of the People's Republic of China, 2023YFF1203504"
   ],
-  "Version": "1.0.11"
+  "Version": "1.0.13"
 }
