@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS and demographic data for 3- to 9-month infants with congenital sensorineural hearing loss",
-  "description": "Resting-state functional near-infrared spectroscopy (fNIRS) recordings acquired during sleep from 3- to 9-month-old infants with congenital sensorineural hearing loss and age- and gender-matched typically developing infants. The dataset was collected to examine how an initial lack of auditory exposure affects the development of functional brain network lateralization. It contains 110 recordings in BIDS-NIRS (SNIRF) format at 760 and 850 nm, with group and demographic information.",
-  "methods_description": "Resting-state continuous-wave fNIRS data were recorded at 760 and 850 nm from infants during sleep. Original Homer .nirs files were converted to SNIRF 1.1 and organized in BIDS-NIRS without filtering or resampling of the signals.",
+  "description": "Resting-state functional near-infrared spectroscopy (fNIRS) recordings acquired during sleep from infants aged 3 to 9 months, including infants with congenital sensorineural hearing loss and age- and gender-matched typically developing controls. The dataset supports investigation of how an initial lack of auditory exposure affects the development of functional brain network lateralization. It comprises 110 subjects, with raw continuous-wave intensity data in SNIRF format converted to BIDS-NIRS.",
+  "methods_description": "Resting-state fNIRS was recorded during sleep at two wavelengths (760 and 850 nm) using a 2D probe layout of 24 sources and 18 detectors with a nearest source-detector spacing of 3 cm. Original Homer .nirs files were converted to SNIRF 1.1 without filtering or resampling. The recordings contain no event markers.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -52,10 +52,13 @@
       "term": "infant"
     },
     {
-      "term": "congenital sensorineural hearing loss"
+      "term": "sensorineural hearing loss"
     },
     {
       "term": "brain network lateralization"
+    },
+    {
+      "term": "auditory deprivation"
     },
     {
       "term": "brain development"
@@ -99,7 +102,7 @@
     "nirs"
   ],
   "sizes": [
-    "1.21 GB (121 files)"
+    "1.92 GB (231 files)"
   ],
   "formats": [
     ".json",
@@ -115,5 +118,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "eeea686407e662fc58e2a4b9fd5eb0c5c786c81b58fcb0a604aaa9385c946225"
+  "source_hash": "4e0c762cec6fb680661e48c4d0376e1d18aebe50546200407842159590d676f6"
 }
