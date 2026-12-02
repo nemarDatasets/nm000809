@@ -17,6 +17,8 @@ Liu, Guangfang, Zhou, Xin, Hu, Zhenyan, Liu, Yidi, Huo, Endi, Bortfeld, Heather,
 
 ## Source
 
+- Note on omitted source archives, tooling debris, and images: the two redundant original archives (`SNHL_nirs.zip`, `TD_nirs.zip`, which contained macOS `__MACOSX`/`.DS_Store` metadata), four auxiliary PNG screenshots (`FC_NIRS_main.png`, `FC_NIRS_preprocessing.png`, `signal_plot.png`, `terminal_log.png`), and `sub_info.xlsx` are omitted from `sourcedata/dryad_10.5061_dryad.8kprr4z0t/` in this NEMAR deposit and remain available from the upstream CC0-1.0 Dryad release (https://doi.org/10.5061/dryad.8kprr4z0t). All 110 converted BIDS SNIRF recordings carry coded subject IDs and group labels (`SNHL`/`TD`) only, without direct identifiers.
+
 - Repository: dryad (dryad:10.5061/dryad.8kprr4z0t)
 - Dataset DOI: https://doi.org/10.5061/dryad.8kprr4z0t
 - URL: https://datadryad.org/dataset/doi:10.5061/dryad.8kprr4z0t
@@ -26,9 +28,9 @@ Liu, Guangfang, Zhou, Xin, Hu, Zhenyan, Liu, Yidi, Huo, Endi, Bortfeld, Heather,
 - Associated paper: doi:10.1126/sciadv.adx1327 (Developmental alterations in brain network asymmetry in 3- to 9-month infants with congenital sensorineural hearing loss) [paper link (confirmed, repo;reverse;title)]
 
 
-## Licence and ethics status (2026-12-01)
+## Licence and ethics status (2026-12-02)
 
-- Licence recorded for this deposit: CC0-1.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Licence recorded for this deposit: CC0-1.0 (matching the open licence stated by the source record).
 - Ethics approvals recorded in dataset_description.json: approved by the Institutional Review Board of Beijing Children’s Hospital, Capital Medical University and the Institutional Review Board of State Key Laboratory of Cognitive Neuroscience and Learning, Beijing Normal University.
 
 
@@ -91,7 +93,7 @@ Liu, Guangfang, Zhou, Xin, Hu, Zhenyan, Liu, Yidi, Huo, Endi, Bortfeld, Heather,
 
 ## Source data, code and quality checks (version 1.0.2)
 
-- sourcedata/dryad_10.5061_dryad.8kprr4z0t/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- sourcedata/dryad_10.5061_dryad.8kprr4z0t/: the original release files original data archive (auxiliary document/image files removed) (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK (raw (note): 5% of channels have non-positive samples, 2% a median <= 0 (dark / disconnected channels or a device offset; most channels positive)); channel layout CONSISTENT, 11 outlier recordings.

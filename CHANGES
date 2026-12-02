@@ -1,3 +1,13 @@
+1.0.15 2026-12-02
+  - Omitted the two redundant original ZIP archives (SNHL_nirs.zip, TD_nirs.zip, removing embedded macOS tooling debris), four auxiliary PNG images, and sub_info.xlsx from sourcedata/.
+  - Reconciled README and sourcedata/README; all 110 converted SNIRF recordings remain unchanged.
+  - removed 5 auxiliary document/image/debris file(s).
+  - repaired false no-licence boilerplate for open SPDX licence.
+  - updated sourcedata provenance note in README.
+  - updated wording in sourcedata/README.
+  - updated sourcedata provenance note in sourcedata/README.
+  - Version in dataset_description.json set to 1.0.15 (was 1.0.14).
+
 1.0.14 2026-12-02
   - Enrichment: SourceDatasets DOI bare.
   - Enrichment: README citation section.
