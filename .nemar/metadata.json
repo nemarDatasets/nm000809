@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "fNIRS and demographic data for 3- to 9-month infants with congenital sensorineural hearing loss",
-  "description": "Resting-state functional near-infrared spectroscopy (fNIRS) recordings acquired during sleep from infants aged 3 to 9 months, including infants with congenital sensorineural hearing loss (SNHL) and age- and gender-matched typically developing (TD) infants. The dataset supports investigation of how an initial lack of auditory exposure affects the development of functional brain network lateralization. It comprises 110 SNIRF recordings converted to BIDS-NIRS, with group labels.",
-  "methods_description": "Resting-state fNIRS was recorded during sleep with a Huichuang NirSmart device at 10 Hz using wavelengths of 760 and 850 nm. Original Homer .nirs files were converted to SNIRF 1.1 without filtering or resampling, and the probe layout comprised 24 sources and 18 detectors.",
+  "description": "Resting-state functional near-infrared spectroscopy (fNIRS) recordings acquired during sleep from infants aged 3 to 9 months, including infants with congenital sensorineural hearing loss (SNHL) and typically developing (TD) controls. The data were collected to study how an initial lack of auditory exposure affects the development of functional network lateralization. This release is a BIDS-NIRS (SNIRF) conversion of a public Dryad deposit and contains 110 recordings with group labels. Note that participant counts and detector numbers reported in the associated paper (e.g., 115 participants, 16 detectors) differ from the deposited data (110 participants, 18 detectors); the data are kept as released.",
+  "methods_description": "Resting-state fNIRS was recorded during sleep with a Huichuang NirSmart device at 10 Hz, using wavelengths of 760 and 850 nm. The probe had 24 sources and 18 detectors with about 3 cm source-detector distance. Original Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling, or rescaling.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -46,23 +46,39 @@
       "term": "fNIRS"
     },
     {
-      "term": "Hearing Loss, Sensorineural",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D006319"
+      "term": "congenital sensorineural hearing loss"
     },
     {
-      "term": "Infant",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D007223"
+      "term": "infants"
     },
     {
       "term": "resting state"
     },
     {
-      "term": "brain network lateralization"
+      "term": "functional network lateralization"
     },
     {
-      "term": "functional connectivity"
+      "term": "brain development"
+    },
+    {
+      "term": "Hearing Loss, Sensorineural",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "near-infrared spectroscopy"
+    },
+    {
+      "term": "auditory deprivation"
+    },
+    {
+      "term": "sleep"
+    },
+    {
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -115,5 +131,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "b735086bc1ded79e7429dc576bfeeef476ba2e18fdd49f7132457a4b377c3292"
+  "source_hash": "11bb8d6dfe1cd32bda469f6a93cb2bdb6e84e9c8681abcb58c7301375968a11f"
 }
