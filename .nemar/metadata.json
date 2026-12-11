@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "fNIRS and demographic data for 3- to 9-month infants with congenital sensorineural hearing loss",
-  "description": "Resting-state functional near-infrared spectroscopy (fNIRS) recordings acquired during sleep from infants aged 3 to 9 months, including infants with congenital sensorineural hearing loss (SNHL) and typically developing (TD) controls. The data were collected to study how an initial lack of auditory exposure affects the development of functional network lateralization. This release is a BIDS-NIRS (SNIRF) conversion of a public Dryad deposit and contains 110 recordings with group labels. Note that participant counts and detector numbers reported in the associated paper (e.g., 115 participants, 16 detectors) differ from the deposited data (110 participants, 18 detectors); the data are kept as released.",
-  "methods_description": "Resting-state fNIRS was recorded during sleep with a Huichuang NirSmart device at 10 Hz, using wavelengths of 760 and 850 nm. The probe had 24 sources and 18 detectors with about 3 cm source-detector distance. Original Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling, or rescaling.",
+  "description": "Resting-state functional near-infrared spectroscopy (fNIRS) recordings acquired during sleep from infants aged 3 to 9 months with congenital sensorineural hearing loss (SNHL) and age- and gender-matched typically developing (TD) infants. The dataset supports investigation of how an initial lack of auditory exposure affects the development of functional brain network lateralization. It comprises 110 SNIRF recordings in BIDS-NIRS format with group labels and demographic information.",
+  "methods_description": "Resting-state fNIRS was recorded during sleep with a Huichuang NirSmart device at 10 Hz using wavelengths of 760 and 850 nm. Original Homer .nirs files were converted to SNIRF 1.1 without filtering or resampling, with 2D probe-plane optode layouts (24 sources, 18 detectors).",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -46,39 +46,19 @@
       "term": "fNIRS"
     },
     {
-      "term": "congenital sensorineural hearing loss"
+      "term": "infants"
     },
     {
-      "term": "infants"
+      "term": "congenital sensorineural hearing loss"
     },
     {
       "term": "resting state"
     },
     {
-      "term": "functional network lateralization"
+      "term": "brain network lateralization"
     },
     {
       "term": "brain development"
-    },
-    {
-      "term": "Hearing Loss, Sensorineural",
-      "subject_scheme": "MeSH"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH"
-    },
-    {
-      "term": "near-infrared spectroscopy"
-    },
-    {
-      "term": "auditory deprivation"
-    },
-    {
-      "term": "sleep"
-    },
-    {
-      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -122,6 +102,7 @@
     "1.92 GB (231 files)"
   ],
   "formats": [
+    ".html",
     ".json",
     ".md",
     ".py",
@@ -131,5 +112,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "11bb8d6dfe1cd32bda469f6a93cb2bdb6e84e9c8681abcb58c7301375968a11f"
+  "source_hash": "c1ba842726453bac513a903d4b2bfacb9521a821d35f57abe076575bb1378b8d"
 }
