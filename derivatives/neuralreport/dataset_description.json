@@ -1,0 +1,5 @@
+{
+  "Name": "NeuralReport QC: fNIRS and demographic data for 3- to 9-month infants with congenital sensorineural hearing loss",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "derivative"
+}
