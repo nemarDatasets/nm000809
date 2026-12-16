@@ -13,7 +13,7 @@ Auditory exposure plays a crucial role in shaping brain development, but little 
 
 ## Citation and contact
 
-Liu, Guangfang, Zhou, Xin, Hu, Zhenyan, Liu, Yidi, Huo, Endi, Bortfeld, Heather, Dong, Qi, Chen, Chunhui, Liu, Haihong, Niu, Haijing. "fNIRS and demographic data for 3- to 9-month infants with congenital sensorineural hearing loss". https://datadryad.org/dataset/doi:10.5061/dryad.8kprr4z0t. This deposit is a signal-identical BIDS conversion of that release.
+Liu, Guangfang, Zhou, Xin, Hu, Zhenyan, Liu, Yidi, Huo, Endi, Bortfeld, Heather, Dong, Qi, Chen, Chunhui, Liu, Haihong, Niu, Haijing. "fNIRS and demographic data for 3- to 9-month infants with congenital sensorineural hearing loss". https://datadryad.org/dataset/doi:10.5061/dryad.8kprr4z0t. This deposit is a converted from upstream recordings BIDS conversion of that release.
 
 ## Source
 
@@ -36,7 +36,7 @@ Liu, Guangfang, Zhou, Xin, Hu, Zhenyan, Liu, Yidi, Huo, Endi, Bortfeld, Heather,
 
 ## At a glance
 
-- 110 participant(s); 110 SNIRF recording(s); task(s): rest; device (sidecar): Huichuang NirSmart; sampling 10.0 Hz (conversion is signal-identical; details in Conversion below).
+- 110 participant(s); 110 SNIRF recording(s); task(s): rest; device (sidecar): Huichuang NirSmart; sampling 10.0 Hz (conversion is converted from upstream recordings; details in Conversion below).
 
 ## Contents of this copy
 
