@@ -1,5 +1,12 @@
 {
-  "Name": "NeuralReport QC: fNIRS and demographic data for 3- to 9-month infants with congenital sensorineural hearing loss",
+  "Name": "NeuralReport Quality Control & Feasibility Report",
   "BIDSVersion": "1.10.0",
-  "DatasetType": "derivative"
+  "DatasetType": "derivative",
+  "GeneratedBy": [
+    {
+      "Name": "neuralreport",
+      "Version": "0.1.0",
+      "CodeURL": "https://github.com/facebookresearch/neuroai"
+    }
+  ]
 }
