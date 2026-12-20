@@ -1,7 +1,7 @@
 {
  "id": "dryad_10_5061_dryad_8kprr4z0t",
  "qc_version": "qc-1",
- "tree": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/l9/corr/dryad_10_5061_dryad_8kprr4z0t/bids",
+ "tree": "DATA_ROOT",
  "n_recordings": 110,
  "n_read": 110,
  "read_errors": [],

@@ -21,5 +21,5 @@
  "known_issues": [
   "Raw light intensity as released contains zero or negative samples in 55 of 110 runs (211 of 14080 channel recordings; 0.44% of all samples). Light intensity is positive, so these are dark or disconnected channels, or values from which the device or export subtracted an offset; the release does not say which. The values are kept as released, so a logarithmic optical-density conversion is undefined for these samples"
  ],
- "known_issues_evidence": "lane 9 U (5 Nov 2026): QC (R6/qc/units/dryad_10_5061_dryad_8kprr4z0t.json) raw NOTE, '>1% non-positive samples'; full scan of the converted SNIRF files (l9/U/scan_raw.py; SNIRF copied/converted without rescaling): 373149 negative and 21389 zero samples of 89887616, 211 channel recordings with any non-positive sample, 40 with more than half; no source document states a dark-offset subtraction or another scale, so no relabel"
+ "known_issues_evidence": "lane 9 U (5 Nov 2026): QC (DATA_ROOT/qc/units/dryad_10_5061_dryad_8kprr4z0t.json) raw NOTE, '>1% non-positive samples'; full scan of the converted SNIRF files (l9/U/scan_raw.py; SNIRF copied/converted without rescaling): 373149 negative and 21389 zero samples of 89887616, 211 channel recordings with any non-positive sample, 40 with more than half; no source document states a dark-offset subtraction or another scale, so no relabel"
 }

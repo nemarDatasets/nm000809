@@ -6,7 +6,8 @@
 - Title (repository metadata): fNIRS and demographic data for 3- to 9-month infants with congenital sensorineural hearing loss
 - Retrieved: 2026-11-04T11:10:10Z by the fNIRS census downloader (files fetched from the repository API; the repository checksum of each file was checked at download where the repository publishes one).
 - Licence stated by the source: CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/legalcode); see LICENCE-source.txt.
-- Files: 2 of 9 original files included (`README.md`, `read_nirs.py`, plus manifest/checksum metadata). The two redundant original ZIP archives (`SNHL_nirs.zip`, `TD_nirs.zip`, containing macOS tooling metadata), four auxiliary PNG images, and `sub_info.xlsx` are omitted from this NEMAR deposit and remain available from the upstream CC0-1.0 Dryad release https://doi.org/10.5061/dryad.8kprr4z0t.
+- Exact files on disk (9): `LICENCE-source.txt`, `README`, `subject_map.tsv`, `dryad_10.5061_dryad.8kprr4z0t/EXCLUDED.tsv`, `dryad_10.5061_dryad.8kprr4z0t/MANIFEST.tsv`, `dryad_10.5061_dryad.8kprr4z0t/README.md`, `dryad_10.5061_dryad.8kprr4z0t/read_nirs.py`, `paper/10.1126_sciadv.adx1327.txt`, and `paper/LICENSE.txt`.
+- The retained Dryad subset contains `dryad_10.5061_dryad_8kprr4z0t/README.md`, `read_nirs.py`, and manifest/exclusion metadata. The two redundant original archives (`SNHL_nirs.zip`, `TD_nirs.zip`), four PNG images (`FC_NIRS_main.png`, `FC_NIRS_preprocessing.png`, `signal_plot.png`, `terminal_log.png`), and `sub_info.xlsx` are intentionally omitted and remain available from the upstream CC0-1.0 Dryad release https://doi.org/10.5061/dryad.8kprr4z0t.
 - Checksums: dryad_10.5061_dryad.8kprr4z0t/MANIFEST.tsv lists path, bytes, sha256 and md5 of every included file and the repository checksum (match / n/a when the repository publishes none). Repository checksum checks: {"repo_checksum_sha256_match": 9}.
 - Download receipts of our downloader (DONE, receipt.json, *.verified checksum files: 11 files) are not part of the release and are not included.
 
@@ -14,13 +15,13 @@
 
 Every original file was screened (archives and office files member by member, HDF5/SNIRF and MAT strings, EDF headers, text). A file is left out when it holds a direct identifier: an e-mail address outside documentation files, a phone number, an identifier label (medical-record number, birth-date or patient-name labels), a filled person-name header field, a participant code that the BIDS conversion replaced by a pseudonym, an EDF patient field with a name or birth date, a camera photograph, or audio/video. Matched text is never recorded.
 - Left out: 0 files (0 bytes); reasons (files): none. List: dryad_10.5061_dryad.8kprr4z0t/EXCLUDED.tsv.
-- Dates and times: 1 included files contain date strings (acquisition dates/times as released by the authors). They are kept unchanged in sourcedata; the BIDS files of this copy carry no recording dates.
+- Dates and times: 1 included file contains dates in its paper/provenance text (publication or retrieval/administrative dates). No participant dates or acquisition dates remain in the retained sourcedata; the BIDS files also carry no recording dates.
 - The BIDS validator does not read sourcedata/.
 
 ## paper/
 
 - Paper PDF omitted from this copy (text extract in paper/10.1126_sciadv.adx1327.txt): Developmental alterations in brain network asymmetry in 3- to 9-month infants with congenital sensorineural hearing loss (https://doi.org/10.1126/sciadv.adx1327), CC-BY; licence statement in paper/LICENSE.txt.
 
-## Source files not included in this release
+## Exact source files omitted
 
-The original upstream files that the BIDS conversion was made from (1 x .json) are not part of this release; only the converted BIDS data are. The exact upstream source is cited in SourceDatasets and in the Source section above.
+`SNHL_nirs.zip`, `TD_nirs.zip`, `FC_NIRS_main.png`, `FC_NIRS_preprocessing.png`, `signal_plot.png`, `terminal_log.png`, and `sub_info.xlsx` are not part of this release. The converted BIDS recordings are at the dataset root; the exact upstream source is cited in `dataset_description.json`.

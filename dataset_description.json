@@ -22,7 +22,7 @@
   ],
   "GeneratedBy": [
     {
-      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Name": "BIDS-NIRS conversion scripts",
       "Version": "ca02b73ce3",
       "CodeURL": "https://github.com/nemarDatasets/nm000809/tree/main/code",
       "Description": "Conversion of the public release to BIDS-NIRS"
@@ -43,5 +43,5 @@
     "Ministry of Science and Technology of the People's Republic of China, 2021ZD0200500",
     "Ministry of Science and Technology of the People's Republic of China, 2023YFF1203504"
   ],
-  "Version": "1.0.18"
+  "Version": "1.0.19"
 }

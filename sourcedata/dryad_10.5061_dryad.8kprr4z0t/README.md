@@ -1,4 +1,4 @@
-> Note: In this NEMAR deposit, the redundant archives (`SNHL_nirs.zip`, `TD_nirs.zip`), `sub_info.xlsx`, and example PNG screenshots are omitted (all recordings are converted to BIDS SNIRF at the dataset root; original files remain available from https://doi.org/10.5061/dryad.8kprr4z0t).
+> Note: In this NEMAR deposit, the redundant archives (`SNHL_nirs.zip`, `TD_nirs.zip`), `sub_info.xlsx`, and all four example PNG screenshots are omitted. All recordings are converted to BIDS SNIRF at the dataset root; the omitted originals remain available from https://doi.org/10.5061/dryad.8kprr4z0t.
 
 # fNIRS and demographic data for 3- to 9-month infants with congenital sensorineural hearing loss
 

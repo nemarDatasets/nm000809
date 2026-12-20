@@ -1,9 +1,9 @@
 # Review packet: dryad_10_5061_dryad_8kprr4z0t
 
 - cid: dryad:10.5061/dryad.8kprr4z0t | family: homer_nirs | census format: nirs | device: unknown | licence: CC0-1.0 | census hours 19.51 | census participants 60
-- BIDS tree: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/dryad_10_5061_dryad_8kprr4z0t/bids
-- converter snapshot: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/7c18783a3b/scripts/fnirs_bids (commit 7c18783a3b)
-- dataset config: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/7c18783a3b/scripts/fnirs_bids/configs/dryad_10_5061_dryad_8kprr4z0t.json
+- BIDS tree: DATA_ROOT
+- converter snapshot: DATA_ROOT (commit 7c18783a3b)
+- dataset config: DATA_ROOT
 
 ## Gate report
 ```json
@@ -115,9 +115,9 @@
   ],
   "GeneratedBy": [
     {
-      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Name": "fnirs_bids converter (BIDS-NIRS conversion, scripts/fnirs_bids)",
       "Version": "7c18783a3b",
-      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
+      "CodeURL": "https://github.com/bruAristimunha/BIDS-NIRS conversion/tree/fnirs-bids/scripts/fnirs_bids",
       "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
     }
   ],

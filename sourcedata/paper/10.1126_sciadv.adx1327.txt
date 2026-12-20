@@ -1,7 +1,7 @@
 # Plain text of the paper: Guangfang Liu (first author) (2025). Developmental alterations in brain network asymmetry in 3- to 9-month infants with congenital sensorineural hearing loss. Science Advances. https://doi.org/10.1126/sciadv.adx1327
 # Source of this copy: https://github.com/elifesciences/enhanced-preprints-data/raw/master/data/88995/v1/88995-v1.pdf (acceptedVersion), retrieved 2026-11-08T15:37:36Z; source sha256 2a7bee0598ac2db00f7cfd2608c228d749f2531f5269b984914eaac9f6525d39.
 # Licence of this copy: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.
-# Converted to plain text by the facts lane (pypdf 6.21.4). Spans that the privacy screen of this deposit flags (dates, e-mail addresses, phone numbers, identifier labels, pseudonymised codes) are replaced by "[screened]"; the text is otherwise as extracted.
+# Converted to plain text by the text extraction process (pypdf 6.21.4). Spans that the privacy screen of this deposit flags (dates, e-mail addresses, phone numbers, identifier labels, pseudonymised codes) are replaced by "[screened]"; the text is otherwise as extracted.
 
 --- page 1 ---
 
