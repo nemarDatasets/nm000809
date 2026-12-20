@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS and demographic data for 3- to 9-month infants with congenital sensorineural hearing loss",
-  "description": "Resting-state functional near-infrared spectroscopy (fNIRS) recordings acquired during sleep from infants aged 3 to 9 months, including infants with congenital sensorineural hearing loss (SNHL) and typically developing (TD) controls. The dataset was collected to examine how an initial lack of auditory exposure affects the development of functional network lateralization. It includes 110 SNIRF recordings with group labels, converted to BIDS-NIRS from the original Dryad release.",
-  "methods_description": "Resting-state fNIRS was recorded during infant sleep with a Huichuang NirSmart system at 10 Hz using wavelengths of 760 and 850 nm. The probe had 24 sources and 18 detectors with a source-detector distance of about 3 cm. Homer .nirs files were converted to SNIRF without filtering or resampling.",
+  "description": "Resting-state functional near-infrared spectroscopy (fNIRS) recordings acquired during sleep from infants aged 3 to 9 months, including infants with congenital sensorineural hearing loss and typically developing controls. The release contains 110 subjects, each with a 128-channel SNIRF recording sampled at 10 Hz, together with demographic data. It supports study of developmental alterations in functional brain networks associated with early hearing loss.",
+  "methods_description": "Resting-state fNIRS was recorded during sleep with 128 channels at a 10 Hz sampling rate. Recordings are stored as SNIRF files in BIDS-NIRS format under the task label 'rest', with no event markers. The data were converted from the original Dryad release.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -46,19 +46,16 @@
       "term": "fNIRS"
     },
     {
-      "term": "congenital sensorineural hearing loss"
+      "term": "resting state"
     },
     {
       "term": "infants"
     },
     {
-      "term": "resting state"
+      "term": "congenital sensorineural hearing loss"
     },
     {
-      "term": "brain network lateralization"
-    },
-    {
-      "term": "auditory deprivation"
+      "term": "brain network asymmetry"
     },
     {
       "term": "Hearing Loss, Sensorineural",
@@ -117,5 +114,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "7e84e234ccbabdca1d9c93a7a61d302178eb1d50a8015cdb6363371f095d9129"
+  "source_hash": "91f5ce1d5fce509f4da0b2706796b70c055400bad53ac2b2525f8edfa63cb942"
 }
