@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS and demographic data for 3- to 9-month infants with congenital sensorineural hearing loss",
-  "description": "Resting-state functional near-infrared spectroscopy (fNIRS) recordings acquired during sleep from infants aged 3 to 9 months, including infants with congenital sensorineural hearing loss and typically developing controls. The release contains 110 subjects, each with a 128-channel SNIRF recording sampled at 10 Hz, together with demographic data. It supports study of developmental alterations in functional brain networks associated with early hearing loss.",
-  "methods_description": "Resting-state fNIRS was recorded during sleep with 128 channels at a 10 Hz sampling rate. Recordings are stored as SNIRF files in BIDS-NIRS format under the task label 'rest', with no event markers. The data were converted from the original Dryad release.",
+  "description": "Resting-state functional near-infrared spectroscopy (fNIRS) recordings acquired during sleep from 110 infants aged 3 to 9 months, including infants with congenital sensorineural hearing loss and typically developing controls. Each recording has 128 channels and was sampled at 10 Hz. Demographic information accompanies the recordings, which support studies of early functional brain network development and asymmetry in infants with hearing loss. The data are converted to BIDS-NIRS (SNIRF) from the Dryad release.",
+  "methods_description": "Resting-state fNIRS was recorded during infant sleep with 128 channels at a 10 Hz sampling rate. The recordings contain no task events and are stored as SNIRF files in BIDS-NIRS format, converted from the original Dryad release.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -49,10 +49,13 @@
       "term": "resting state"
     },
     {
-      "term": "infants"
+      "term": "infant"
     },
     {
       "term": "congenital sensorineural hearing loss"
+    },
+    {
+      "term": "functional connectivity"
     },
     {
       "term": "brain network asymmetry"
@@ -114,5 +117,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "91f5ce1d5fce509f4da0b2706796b70c055400bad53ac2b2525f8edfa63cb942"
+  "source_hash": "cebf40152bf1b04e0aeb4b22a428872796cd3250addd9d2a866639dfc913c01b"
 }
