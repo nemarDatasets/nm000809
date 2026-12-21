@@ -1,3 +1,6 @@
+1.0.20	2026-12-21
+  - Removed internal workflow and filesystem details from public deposit material; preserved dataset contents.
+
 1.0.19	2026-12-20
   - Cured Gate v3.0 findings: sanitized code and sourcedata metadata, documented the exact release contents and omitted upstream files, and verified counts and sampling metadata.
 

@@ -117,8 +117,8 @@
     {
       "Name": "fnirs_bids converter (BIDS-NIRS conversion, scripts/fnirs_bids)",
       "Version": "7c18783a3b",
-      "CodeURL": "https://github.com/bruAristimunha/BIDS-NIRS conversion/tree/fnirs-bids/scripts/fnirs_bids",
-      "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
+      "CodeURL": "https://github.com/nemarDatasets/nm000809/tree/main/code/conversion/scripts/fnirs_bids",
+      "Description": "Conversion of the public release to BIDS-NIRS"
     }
   ],
   "SourceDatasets": [
@@ -262,7 +262,7 @@ sub-td9	TD
 ```
 # fNIRS and demographic data for 3- to 9-month infants with congenital sensorineural hearing loss
 
-Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+Public fNIRS data release converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
 
 ## Original description (repository metadata, shortened)
 

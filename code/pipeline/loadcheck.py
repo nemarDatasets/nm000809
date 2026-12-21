@@ -1,8 +1,8 @@
-"""Ready-to-process load check (dataset maintainer 4 Nov 21:37): every recording of a BIDS-NIRS tree must load with
+"""Ready-to-process load check: every recording of a BIDS-NIRS tree must load with
 mne_bids.read_raw_bids with fNIRS channel types, a sampling frequency equal to the sidecar, events = annotations,
 and plausible units. Read-only on the tree. Writes <out>/<id>.json and appends one line per dataset to <out>/summary.tsv.
 
-usage: loadcheck.py --out DIR [--root DATA_ROOT/work] [--jobs N] [--max-files N] id [id ...]
+usage: loadcheck.py --out DIR [--root DIR] [--jobs N] [--max-files N] id [id ...]
 """
 import argparse
 import csv

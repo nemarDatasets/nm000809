@@ -1,4 +1,4 @@
-"""Shared helpers for the fnirs500 lane (batch jobs only; stdlib only).
+"""Shared helpers for the fnirs500 scripts (stdlib only).
 
 - HTTP with per-host pacing, Retry-After / X-RateLimit handling, bounded retries, and a pod-local response cache
   (DATA_ROOT, gzip JSON per request) that is published to Ceph as new tar files every few minutes.
@@ -21,7 +21,7 @@ import urllib.parse
 import urllib.request
 
 UA = 'eegdash-fnirs500/0.1 (mailto:<EMAIL>)'
-WORK = os.environ.get('WORK_LOCAL', '/work')
+WORK = os.environ.get('WORK_LOCAL', '.')
 CACHE = os.path.join(WORK, 'cache')
 DATA_ROOT = os.environ.get('DATA_ROOT', 'DATA_ROOT')
 JOB = os.environ.get('JOB_NAME', 'local')

@@ -1,4 +1,4 @@
-"""Review packet for one converted dataset (input to the per-dataset code review) + lane status snapshot.
+"""Review packet for one converted dataset with a status snapshot.
 
 Usage: python -m fnirs_bids.packet <DATA_ROOT> [--loop SECONDS --until EPOCH]
 For every R6DATA_ROOT whose STATE ends with 'gated_ok' or 'gate_failed' and whose packet is missing or older than the

@@ -1,3 +1,3 @@
-REVIEW FIX resolved and re-gated (coordinator lane 8, 2026-11-05T09:36:47Z)
+REVIEW FIX resolved and re-gated (review coordination, 2026-11-05T09:36:47Z)
 review: DATA_ROOT/reviews/dryad_10_5061_dryad_8kprr4z0t.md
 verify: DATA_ROOT/reviews/verify/dryad_10_5061_dryad_8kprr4z0t.md (VERIFY: RESOLVED, all P0/P1) on 7c18783a3b; GATE_OK; loadcheck LOAD_OK

@@ -1,4 +1,4 @@
-"""Merge the OpenAlex/Exa/OSF-related lane outputs (DATA_ROOT/extra, worker b098fd36) into DATA_ROOT/verify (idempotent).
+"""Merge the OpenAlex/Exa/OSF-related outputs into the verification directory (idempotent).
 
     python3 merge_extra.py DATA_ROOT
 

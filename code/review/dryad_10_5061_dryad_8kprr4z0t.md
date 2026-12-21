@@ -1,6 +1,6 @@
 VERDICT: FIX
 
-# QA review: dryad_10_5061_dryad_8kprr4z0t (lane 7, rv_02, 2026-11-05)
+# QA review: dryad_10_5061_dryad_8kprr4z0t (2026-11-05)
 
 ## Summary
 Homer .nirs (MATLAB v5/v7.3) to SNIRF, 110 recordings, 110 infants (SNHL 50 + TD 60, IDs restart per group, hence the hl/td prefixes).
