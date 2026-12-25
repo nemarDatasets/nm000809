@@ -1,5 +1,7 @@
 # fNIRS and demographic data for 3- to 9-month infants with congenital sensorineural hearing loss
 
+The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+
 Version 1.0.20
 
 NEMAR dataset nm000809: resting-state fNIRS recordings during sleep in infants with and without congenital sensorineural hearing loss. The source release is Dryad DOI [10.5061/dryad.8kprr4z0t](https://doi.org/10.5061/dryad.8kprr4z0t), distributed under CC0-1.0. Please cite the source release and the associated paper, DOI [10.1126/sciadv.adx1327](https://doi.org/10.1126/sciadv.adx1327).
