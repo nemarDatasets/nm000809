@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS and demographic data for 3- to 9-month infants with congenital sensorineural hearing loss",
-  "description": "Resting-state functional near-infrared spectroscopy (fNIRS) recordings acquired during sleep from 110 infants aged 3 to 9 months, including infants with congenital sensorineural hearing loss and typically developing controls. Each recording has 128 channels and was sampled at 10 Hz. Demographic information accompanies the recordings, which support studies of early functional brain network development and asymmetry in infants with hearing loss. The data are converted to BIDS-NIRS (SNIRF) from the Dryad release.",
-  "methods_description": "Resting-state fNIRS was recorded during infant sleep with 128 channels at a 10 Hz sampling rate. The recordings contain no task events and are stored as SNIRF files in BIDS-NIRS format, converted from the original Dryad release.",
+  "description": "Resting-state functional near-infrared spectroscopy (fNIRS) recordings acquired during sleep from 110 infants aged 3 to 9 months, including infants with congenital sensorineural hearing loss and typically developing controls. The dataset includes demographic information and supports investigation of early developmental alterations in brain functional networks. Data are provided in BIDS-NIRS format as SNIRF files with 128 channels sampled at 10 Hz.",
+  "methods_description": "Resting-state fNIRS was recorded during infant sleep with 128 channels at a 10.0 Hz sampling rate. Recordings were converted from the original Dryad release to BIDS-NIRS SNIRF format. The study was approved by the institutional review boards of Beijing Children's Hospital and Beijing Normal University.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -46,16 +46,13 @@
       "term": "fNIRS"
     },
     {
-      "term": "resting state"
-    },
-    {
-      "term": "infant"
+      "term": "infants"
     },
     {
       "term": "congenital sensorineural hearing loss"
     },
     {
-      "term": "functional connectivity"
+      "term": "resting state"
     },
     {
       "term": "brain network asymmetry"
@@ -117,5 +114,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "cebf40152bf1b04e0aeb4b22a428872796cd3250addd9d2a866639dfc913c01b"
+  "source_hash": "0da509a2e1acf35d325ef0a9c2d001e88894fde95be4c20ce6073ec2401cdd7e"
 }
