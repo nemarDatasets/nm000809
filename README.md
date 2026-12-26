@@ -2,7 +2,7 @@
 
 Raw resting-state functional near-infrared spectroscopy (fNIRS) recordings acquired during sleep in infants aged 3 to 9 months, with congenital sensorineural hearing loss (SNHL) or typical development (TD). This is a BIDS-NIRS conversion of the public Dryad release cited below.
 
-Version 1.0.23
+Version 1.0.24
 
 ## Source
 
@@ -16,7 +16,7 @@ Version 1.0.23
 - 110 SNIRF recordings, 19.5069 hours in total. Every recording has 128 channels (64 source-detector pairs at 760 nm and 850 nm) sampled at 10 Hz.
 - The signals are the raw light intensities of the source `.nirs` files. No filtering or resampling was applied in the conversion.
 - The task label is `rest`: resting state during sleep. There are no event files or event markers.
-- Subject labels combine the group prefix with the numeric part of each Dryad recording label. `participants.tsv` gives the group of each subject.
+- Subject labels are cohort-specific study codes. `participants.tsv` gives the group of each subject.
 
 ## Acquisition and interpretation
 
@@ -37,6 +37,10 @@ Liu et al., [Science Advances, Materials and Methods, Participants](https://pmc.
 All 50 recordings from `SNHL_nirs.zip` and all 60 from `TD_nirs.zip` were converted. The participant table contains only the BIDS label and group. The workbook `sub_info.xlsx` and its age and auditory brainstem response measurements are omitted.
 
 Earlier commits contain the original archives, four Dryad images, three quality-control plots, a workbook and a paper PDF. The current tree excludes those files and the archives’ macOS metadata. The Dryad images illustrate software, a signal plot and terminal output. Two show a coded example filename. The three quality-control plots summarize channel and signal quality. None of the seven images shows a participant face or name. The original Dryad README and reader script are available from the source record.
+
+## Privacy and reuse
+
+The current tree contains 110 SNIRF files. Earlier commits contain a further 110 SNIRF file pointers and a table linking source codes to BIDS labels. The table is absent from the current tree, but anyone with access to the full Git history can still retrieve it. The study codes remain linkable to the public source. The bundled converter no longer writes this table, and the enrichment script no longer copies it into the dataset.
 
 ## Directory layout
 

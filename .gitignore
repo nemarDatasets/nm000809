@@ -1,1 +1,4 @@
 .nemar/
+subject_map.tsv
+subject_labels.tsv
+conv_subject_map.tsv

@@ -1,3 +1,7 @@
+1.0.24	2026-12-26
+  - Documented historical participant linkage and stopped the bundled scripts from writing or packaging a label table.
+  - Corrected cohort, recording and task metadata in the conversion inputs. Summarized review examples by group.
+
 1.0.23	2026-12-26
   - Replaced stored inventory with direct archive enumeration. Omitted internal comparison reports and condensed release notes.
 

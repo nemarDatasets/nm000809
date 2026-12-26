@@ -1,10 +1,10 @@
 # code/ of this NEMAR deposit
 
-- conversion/scripts/: the fnirs_bids converter exactly as it was at commit ca02b73ce3 (the commit that wrote this tree; GeneratedBy in dataset_description.json), with this dataset's config (conversion/scripts/fnirs_bids/configs/dryad_10_5061_dryad_8kprr4z0t.json when one was used).
+- conversion/scripts/: the fnirs_bids converter based on commit ca02b73ce3, adapted to omit the participant mapping table, with this dataset's config (conversion/scripts/fnirs_bids/configs/dryad_10_5061_dryad_8kprr4z0t.json when one was used).
 - conversion/inputs/: release metadata and conversion plan. The runner lists recordings directly from both Dryad archives.
 - conversion/run.sh: re-runs the conversion into a new directory (python + requirements.txt). It expects the files of the Dryad release (https://doi.org/10.5061/dryad.8kprr4z0t) under sourcedata/dryad_10.5061_dryad.8kprr4z0t/; they are not included here and must be downloaded first.
-- pipeline/: gate, load-check, deposit, QC and enrich scripts used by the campaign.
-- review/: the code review of this conversion, its fix verification, gate report, load check and deposit verification.
+- pipeline/: historical pipeline scripts. The enrichment script has been edited to omit the mapping table. Run conversion separately in an isolated workspace. Keep source archives and intermediate files outside the distributed tree.
+- review/: historical conversion review and verification notes with examples summarized. See the dataset README for the current layout.
 - qc/: unit check (units.json) and channel-distribution check (channels.json, recordings.tsv); see qc/README.
 - processing/: config.py (MNE-BIDS-Pipeline-style settings) + fnirs_pipeline.py: one-command processing into derivatives/.
 - track2/: record of the metadata enrichment sources.

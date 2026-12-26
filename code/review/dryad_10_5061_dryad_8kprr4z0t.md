@@ -1,3 +1,5 @@
+> Historical review, with participant examples generalized. See the root README for current metadata.
+
 VERDICT: FIX
 
 # QA review: dryad_10_5061_dryad_8kprr4z0t (2026-11-05)
@@ -17,10 +19,10 @@ The P2 items are about how optode positions are described and about demographics
 - Fix (config): `"task": "rest"`. Add a README line saying the label comes from the paper (see PROPOSED_CONFIG known_gaps).
 
 ### P2-1 Optode position text is false for 92 of 110 recordings
-- Evidence: every source file has the same 2-D SD.SrcPos/DetPos layout. Checked SNHL sub01 and TD sub60: z = 0, and the first rows are identical.
+- Evidence: every source file has the same 2-D SD.SrcPos/DetPos layout. Checked SNHL subNN and TD subNN: z = 0, and the first rows are identical.
   Only 18 files (TD) carry SD.SpatialUnit and were written with positions (pos_dim_2: 18). The other 92 were dropped
   ("optode positions without a stated unit ... are not converted"). Their coordsystem.json says "The source file stores no optode positions"
-  (e.g. sub-hl1_coordsystem.json), and README "Optode positions" says "Positions stored in the source files were kept as they are". Both are untrue for those files.
+  (e.g. sub-hlNN_coordsystem.json), and README "Optode positions" says "Positions stored in the source files were kept as they are". Both are untrue for those files.
   As a result, the probe description differs between subjects of the same montage.
 - Fix: NEEDS_CODE. When positions exist but have no unit, coordsystem should say "positions present in source without unit; not converted".
   Alternatively, write the 2-D layout for all files consistently. Since these are layout coordinates, the unit is not physical. The census
@@ -38,12 +40,12 @@ The P2 items are about how optode positions are described and about demographics
 
 ## Checks performed
 - Read packet, gate_report, convert/gate logs, config (snapshot c23d9f42a1), census row, release README.md, sub_info.xlsx.
-- Source read (scipy): SNHL_nirs/sub01 and TD_nirs/sub60. d (6195x128 / 6092x128), t step 0.1 s, `s` nonzero count 0, Lambda [760 850],
+- Source read (scipy): SNHL_nirs/subNN and TD_nirs/subNN. d (6195x128 / 6092x128), t step 0.1 s, `s` nonzero count 0, Lambda [760 850],
   MeasList last rows (24,14/16, wl 2), SrcPos 2-D.
-- BIDS: channels.tsv 128 rows, optodes 42 rows (24 S + 18 D), sub-td60 optodes 2-D with z n/a; participants 110 with group; one SNIRF metaDataTags
-  (MeasurementDate unknown, SubjectID hl1). privacy.json 0 findings; subject labels are group + number, so no source names leak.
+- BIDS: channels.tsv 128 rows, optodes 42 rows (24 S + 18 D), sub-tdNN optodes 2-D with z n/a; participants 110 with group; one SNIRF metaDataTags
+  (MeasurementDate unknown). The group-specific labels remain linkable to the public source.
 - Gate capability: round trip compares the output with an independent re-read of the source; events = 0 is consistent with `s` all zero.
-- Subject grouping: 50 + 60 = 110 matches sub_info.xlsx. Census "60" is the TD folder only. The paper reports 55 SNHL (abstract) / 52 (methods), more than in the release; the README quotes this as paper text.
+- Subject grouping: 50 + 60 = 110 matches sub_info.xlsx. Census "60" is the TD folder only. The published paper reports 52 SNHL and 60 TD infants.
 
 ## Not covered
 - The 8 v7.3 files were not opened individually. Not every subject was compared; the round-trip gate covers this.
@@ -65,7 +67,7 @@ The P2 items are about how optode positions are described and about demographics
  "known_gaps": [
   "task label 'rest' from the associated paper (doi:10.1126/sciadv.adx1327, abstract: 'Resting-state fNIRS imaging data were acquired'); the source files carry no stimulus markers",
   "sub_info.xlsx (group, age range in months, ABR threshold) is not merged into participants.tsv (xlsx table); group comes from the archive name",
-  "8 SNHL files (sub05, sub12, sub22, sub27, sub29, sub34, sub35, sub37) are MATLAB v7.3 (HDF5) .nirs; the others MATLAB v5",
+  "8 SNHL files are MATLAB v7.3 (HDF5) .nirs; the others MATLAB v5",
   "all files store the same 2-D probe layout (SD.SrcPos/DetPos, z = 0); only the 18 files with SD.SpatialUnit keep it in optodes.tsv, the other 92 have n/a coordinates",
   "source fields sigQua, ml (all files) and tIncMan, procInput, userdata, SD.MeasListAct/snr/sci (TD files) are not converted"
  ]

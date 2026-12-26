@@ -1,6 +1,6 @@
 {
   "participant_id": {
-    "Description": "BIDS subject label, using the subject code of the Dryad release"
+    "Description": "Unique BIDS label for one infant. Group prefixes distinguish independent numbering in the two cohorts."
   },
   "group": {
     "Description": "Participant group as given in the source release",
