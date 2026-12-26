@@ -53,3 +53,7 @@ derivatives/neuralreport/  signal quality report
 ## Citation
 
 Liu, Guangfang, et al. "fNIRS and demographic data for 3- to 9-month infants with congenital sensorineural hearing loss." Dryad, 2025. DOI: [10.5061/dryad.8kprr4z0t](https://doi.org/10.5061/dryad.8kprr4z0t).
+
+## Channel Quality Notes
+
+All 110 SNIRF recordings were audited for constant/zero, saturated, and partial-flat channels. 49 constant/zero channels, 32 channels saturated at ceiling/floor (>=50% of samples), and 36 partial-flat channels (117 total) were marked `status="bad"` with `status_description` in their respective `*_channels.tsv` tables.
