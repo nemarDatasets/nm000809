@@ -2,7 +2,7 @@
 
 Raw resting-state functional near-infrared spectroscopy (fNIRS) recordings acquired during sleep in infants aged 3 to 9 months, with congenital sensorineural hearing loss (SNHL) or typical development (TD). This is a BIDS-NIRS conversion of the public Dryad release cited below.
 
-Version 1.0.24
+Version 1.0.26
 
 ## Source
 
@@ -57,3 +57,7 @@ Liu, Guangfang, et al. "fNIRS and demographic data for 3- to 9-month infants wit
 ## Channel Quality Notes
 
 All 110 SNIRF recordings were audited for constant/zero, saturated, and partial-flat channels. 49 constant/zero channels, 32 channels saturated at ceiling/floor (>=50% of samples), and 36 partial-flat channels (117 total) were marked `status="bad"` with `status_description` in their respective `*_channels.tsv` tables.
+
+**Channels with almost no light.** These tests do not find channels that recorded only noise. In a later measurement of all 14,080 channels, 200 channels in 61 recordings had a mean intensity below 0.1 and are still marked `good`; 189 of them showed no heartbeat. Examples confirmed one by one, all at 760 nm, are `S18_D10` and `S18_D12` in `sub-td4` and `S18_D12` in `sub-td12`.
+
+The heartbeat was judged by the ratio of the mean spectral power at 1.5 to 3 Hz (90 to 180 beats per minute) to that at 3.5 to 4.9 Hz; a ratio below 2 counted as no heartbeat. This is a simple rule, not a standard, and the channel tables were not changed. Before analysis, check the mean intensity and the heartbeat of each channel, and do not rely on `status` alone.
