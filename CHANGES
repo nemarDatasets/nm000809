@@ -25,12 +25,12 @@
 
 1.0.15	2026-12-02
   - Omitted the two redundant original ZIP archives (SNHL_nirs.zip, TD_nirs.zip, removing embedded macOS tooling debris), four auxiliary PNG images, and sub_info.xlsx from sourcedata/.
-  - Reconciled README and the README of sourcedata/; all 110 converted SNIRF recordings remain unchanged.
+  - Reconciled README and the sourcedata README; all 110 converted SNIRF recordings remain unchanged.
   - removed 5 auxiliary document/image/debris file(s).
   - repaired false no-licence boilerplate for open SPDX licence.
   - updated sourcedata provenance note in README.
-  - updated wording in the README of sourcedata/.
-  - updated sourcedata provenance note in the README of sourcedata/.
+  - updated wording in the sourcedata README.
+  - updated sourcedata provenance note in the sourcedata README.
   - Version in dataset_description.json set to 1.0.15 (was 1.0.14).
 
 1.0.14	2026-12-02
@@ -82,15 +82,15 @@
 
 1.0.3	2026-11-08
   - Paper/report match (2026-11-08): code/paper_match/ records fact-by-fact deposit value, paper value, verdict, quote, and source/page, with a corresponding README section.
-  - paper folder added to sourcedata/: 10.1126_sciadv.adx1327.txt (CC-BY).
+  - paper folder added to sourcedata: 10.1126_sciadv.adx1327.txt (CC-BY).
   - dataset_description.json: EthicsApprovals added (only fields that were missing).
   - *_nirs.json: Manufacturer, ManufacturersModelName, NIRSPlacementScheme added to 110 sidecar files (descriptive fields stated by the paper); no value from the data changed.
   - README Known issues: 2 disagreement(s) between the paper and the data recorded; the data were kept.
 
 1.0.2	2026-11-05
-  - sourcedata/ added: the original release files exactly as downloaded (9 files, 534,676,479 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (the README of sourcedata/).
+  - sourcedata/ added: the original release files exactly as downloaded (9 files, 534,676,479 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (the sourcedata README).
   - code/ added: converter snapshot ca02b73ce3, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
-  - paper folder added to sourcedata/: open-access PDF of the paper (licence CC-BY, licence statement kept beside it).
+  - paper folder added to sourcedata: open-access PDF of the paper (licence CC-BY, licence statement kept beside it).
   - code/qc/ added: unit check OK (raw (note): 5% of channels have non-positive samples, 2% a median <= 0 (dark / disconnected channels or a device offset; most channels positive)); channel layout CONSISTENT, 11 outlier recordings.
   - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.
   - Intermediate title in an earlier revision, since superseded by the current Name: fNIRS in 3- to 9-month-old infants with congenital sensorineural hearing loss (Liu et al. 2025).
