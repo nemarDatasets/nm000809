@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS and demographic data for 3- to 9-month infants with congenital sensorineural hearing loss",
-  "description": "Raw resting-state functional near-infrared spectroscopy (fNIRS) recordings acquired during sleep from 110 infants aged 3 to 9 months, including infants with congenital sensorineural hearing loss (SNHL) and typically developing (TD) controls. The dataset contains one 128-channel recording per infant, sampled at 10 Hz, covering frontal, temporal, parietal and occipital regions. It is a BIDS-NIRS conversion of a public Dryad release and supports research on early brain network development and asymmetry in hearing loss.",
-  "methods_description": "Data were collected with a continuous-wave NirSmart fNIRS system (Hui Chuang, China) at 10 Hz, using wavelengths of 760 and 850 nm. The probe followed the 10-20 system over both hemispheres. Infants were recorded during sleep in a resting-state condition. Raw light intensities were converted to SNIRF without filtering or resampling.",
+  "description": "Raw resting-state functional near-infrared spectroscopy (fNIRS) recordings acquired during sleep from 110 infants aged 3 to 9 months, 50 with congenital sensorineural hearing loss and 60 typically developing. Each recording has 128 channels (64 source-detector pairs at 760 and 850 nm) covering frontal, temporal, parietal and occipital regions of both hemispheres. This is a BIDS-NIRS conversion of a public Dryad release, supporting studies of developmental alterations in brain network asymmetry.",
+  "methods_description": "Data were collected with a continuous-wave NirSmart instrument (Hui Chuang, China) at 10 Hz. The probe followed the 10-20 system and covered frontal, temporal, parietal and occipital regions of both hemispheres. Recordings were made during sleep, and raw light intensities were converted to SNIRF without filtering or resampling.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -61,11 +61,6 @@
       "term": "Hearing Loss, Sensorineural",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D006319"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -124,5 +119,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "0a915b4dc0fd4bdb07ab6b568ec87df330583fa2c7699659d3f4ed1922587949"
+  "source_hash": "4bb009b82ee1d79c14a4ed15d429da8071e88184969c06ce951858d7d612b8dd"
 }
