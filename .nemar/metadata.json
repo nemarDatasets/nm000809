@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS and demographic data for 3- to 9-month infants with congenital sensorineural hearing loss",
-  "description": "Resting-state functional near-infrared spectroscopy (fNIRS) recordings acquired during sleep from 110 infants aged 3 to 9 months, 50 with congenital sensorineural hearing loss (SNHL) and 60 typically developing (TD). The dataset supports study of developmental alterations in brain network asymmetry in infants with hearing loss. It is a BIDS-NIRS conversion of a public Dryad release and contains raw light-intensity SNIRF files.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NirSmart system (Huichuang, China) during sleep. Each recording has 128 channels (64 source-detector pairs at 760 and 850 nm) sampled at 10 Hz, with a probe placed following the 10-20 system over frontal, temporal, parietal and occipital areas of both hemispheres. Each subject has one resting-state recording, and no filtering or resampling was applied in the conversion.",
+  "description": "Raw resting-state functional near-infrared spectroscopy (fNIRS) recordings acquired during sleep from 110 infants aged 3 to 9 months, including 50 with congenital sensorineural hearing loss (SNHL) and 60 typically developing (TD) controls. Recordings were made with 128-channel continuous-wave fNIRS (760 and 850 nm, 10 Hz) covering frontal, temporal, parietal and occipital regions. The dataset is a BIDS-NIRS conversion of a public Dryad release and supports investigation of early brain network development in infant hearing loss.",
+  "methods_description": "Data were collected with a continuous-wave NirSmart instrument (Hui Chuang, China) sampled at 10 Hz, using a probe with 24 sources and 18 detectors positioned according to the 10-20 system over both hemispheres. Infants were recorded during sleep at rest. Raw light intensities were stored in SNIRF format without filtering or resampling.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -46,13 +46,10 @@
       "term": "fNIRS"
     },
     {
-      "term": "infants"
+      "term": "infant"
     },
     {
-      "term": "Hearing Loss, Sensorineural",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D006319"
+      "term": "congenital sensorineural hearing loss"
     },
     {
       "term": "resting state"
@@ -61,7 +58,9 @@
       "term": "brain network asymmetry"
     },
     {
-      "term": "neurodevelopment"
+      "term": "Hearing Loss, Sensorineural",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D006319"
     }
   ],
   "related_identifiers": [
@@ -88,7 +87,7 @@
     {
       "identifier": "10.7554/eLife.88995.1",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     }
   ],
   "funding_references": [
@@ -120,5 +119,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "69a46eb7fc33d45f1106a7916dff1419480f6dc3cd2cd2572b1bb5db8d079c70"
+  "source_hash": "a2ab1dff337b84618062578767fe00619d87773752bd33e9b9de583e566b0501"
 }
