@@ -1,8 +1,12 @@
 {
   "participant_id": {
-    "Description": "BIDS subject label (source code kept when it is a plain code; otherwise replaced by p### to avoid identifying names)"
+    "Description": "BIDS subject label, using the subject code of the Dryad release"
   },
   "group": {
-    "Description": "Group as given in the source"
+    "Description": "Participant group as given in the source release",
+    "Levels": {
+      "SNHL": "Infants with congenital sensorineural hearing loss",
+      "TD": "Typically developing infants"
+    }
   }
 }

@@ -1,3 +1,9 @@
+1.0.21	2026-12-26
+  - README rewritten to describe the current files: statements about sourcedata/, which is no longer in the dataset, were removed; group counts, ethics statement and differences from the preprint were added.
+  - SourceDatasets Version corrected to 9, the version number of the published Dryad release (was 1).
+  - EthicsApprovals now quotes the full consent and approval sentence of the eLife preprint, which was added to ReferencesAndLinks.
+  - participants.json describes the group levels; code/README describes the files present; one internal comment was removed from code/pipeline/fnirs_datescan.py.
+
 1.0.20	2026-12-21
   - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - Removed internal workflow and filesystem details from public deposit material; preserved dataset contents.

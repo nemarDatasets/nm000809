@@ -1,32 +1,48 @@
 # fNIRS and demographic data for 3- to 9-month infants with congenital sensorineural hearing loss
 
-The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+Resting-state functional near-infrared spectroscopy (fNIRS) recordings acquired during sleep in infants aged 3 to 9 months, with congenital sensorineural hearing loss (SNHL) or typical development (TD). This is a BIDS-NIRS conversion of the public Dryad release cited below.
 
-Version 1.0.20
+Version 1.0.21
 
-NEMAR dataset nm000809: resting-state fNIRS recordings during sleep in infants with and without congenital sensorineural hearing loss. The source release is Dryad DOI [10.5061/dryad.8kprr4z0t](https://doi.org/10.5061/dryad.8kprr4z0t), distributed under CC0-1.0. Please cite the source release and the associated paper, DOI [10.1126/sciadv.adx1327](https://doi.org/10.1126/sciadv.adx1327).
+## Source
 
-## Verified contents
+- Dataset record: Dryad, DOI [10.5061/dryad.8kprr4z0t](https://doi.org/10.5061/dryad.8kprr4z0t), <https://datadryad.org/dataset/doi:10.5061/dryad.8kprr4z0t>. The converted release is the one published on 2025-09-25, which the Dryad API numbers as version 9.
+- Licence: CC0-1.0, as stated by the Dryad record. See `LICENSE`.
+- Associated paper: Science Advances (2025), DOI [10.1126/sciadv.adx1327](https://doi.org/10.1126/sciadv.adx1327). An earlier version is the eLife preprint, DOI [10.7554/eLife.88995.1](https://doi.org/10.7554/eLife.88995.1).
 
-- 110 subjects (`sub-*`), with no session directories (`ses-*`); 110 SNIRF recordings.
-- Every recording has 128 channels and a 10.0 Hz sampling rate, as verified from all `*_channels.tsv` and `*_nirs.json` files.
-- The task label is `rest`; the recordings contain no event files or event markers.
-- Subject identifiers are coded BIDS labels. No direct identifiers or participant/acquisition dates are retained in this release.
+## Contents
 
-## Sourcedata
+- 110 subjects: 50 in group SNHL (`sub-hl*`) and 60 in group TD (`sub-td*`). There is one recording per subject and there are no sessions.
+- 110 SNIRF recordings, 19.5 hours in total. Every recording has 128 channels (64 source-detector pairs at 760 nm and 850 nm) sampled at 10 Hz.
+- The signals are the raw light intensities of the source `.nirs` files. No filtering or resampling was applied in the conversion.
+- The task label is `rest`: resting state during sleep. There are no event files or event markers.
+- Subject labels keep the codes of the Dryad release. `participants.tsv` gives the group of each subject.
 
-The exact nine files under `sourcedata/` are documented in `sourcedata/README`. The retained Dryad subset contains the source README, `read_nirs.py`, and manifest/exclusion metadata, plus the source licence, a subject-code map, and a plain-text paper extract with its licence statement. The two original archives (`SNHL_nirs.zip`, `TD_nirs.zip`), four PNG images (`FC_NIRS_main.png`, `FC_NIRS_preprocessing.png`, `signal_plot.png`, `terminal_log.png`), and `sub_info.xlsx` are intentionally omitted. The included paper extract contains publication/administrative dates; participant and acquisition dates were checked and are absent from the retained sourcedata.
+## Acquisition
+
+Device: NirSmart (Huichuang, China), continuous wave. The eLife preprint describes a probe placed following the 10-20 system that covers frontal, temporal, parietal and occipital areas of both hemispheres.
+
+Two values in the preprint differ from the released files. The files are kept as released:
+
+- The preprint reports 55 SNHL infants; the release holds 50. Both have 60 TD infants.
+- The preprint reports 16 detectors; the probe geometry in the files lists 18. Both have 24 sources and 64 source-detector pairs.
+
+## Ethics
+
+The eLife preprint of the study states: "Informed consent was obtained from infants’ parents, with experimental protocols approved by the Institutional Review Board of Beijing Children’s Hospital, Capital Medical University and the Institutional Review Board of State Key Laboratory of Cognitive Neuroscience and Learning, Beijing Normal University."
+
+## Not included
+
+The source archives (`SNHL_nirs.zip`, `TD_nirs.zip`), `sub_info.xlsx` (group, ID, age and auditory brainstem response threshold), the reader script `read_nirs.py` and four software screenshots are not part of this version. They are available from the Dryad record. Earlier commits of this repository list these files.
 
 ## Directory layout
 
 ```text
-dataset_description.json  participants.json  LICENSE  CHANGES  README.md
-sub-*/nirs/               BIDS SNIRF recordings and sidecars
-sourcedata/               nine retained source/provenance files
-code/                     conversion, processing, QC, and review materials
-derivatives/neuralreport/ generated quality report
+sub-*/nirs/                SNIRF recordings and sidecars
+code/                      conversion, processing and quality-check scripts and records
+derivatives/neuralreport/  signal quality report
 ```
 
 ## Citation
 
-Liu, Guangfang, et al. “fNIRS and demographic data for 3- to 9-month infants with congenital sensorineural hearing loss.” Dryad, 2025. DOI: [10.5061/dryad.8kprr4z0t](https://doi.org/10.5061/dryad.8kprr4z0t).
+Liu, Guangfang, et al. "fNIRS and demographic data for 3- to 9-month infants with congenital sensorineural hearing loss." Dryad, 2025. DOI: [10.5061/dryad.8kprr4z0t](https://doi.org/10.5061/dryad.8kprr4z0t).

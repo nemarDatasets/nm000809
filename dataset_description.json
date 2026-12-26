@@ -18,7 +18,8 @@
   "ReferencesAndLinks": [
     "https://doi.org/10.5061/dryad.8kprr4z0t",
     "https://datadryad.org/dataset/doi:10.5061/dryad.8kprr4z0t",
-    "https://doi.org/10.1126/sciadv.adx1327"
+    "https://doi.org/10.1126/sciadv.adx1327",
+    "https://doi.org/10.7554/eLife.88995.1"
   ],
   "GeneratedBy": [
     {
@@ -32,16 +33,16 @@
     {
       "DOI": "10.5061/dryad.8kprr4z0t",
       "URL": "https://datadryad.org/dataset/doi:10.5061/dryad.8kprr4z0t",
-      "Version": "1"
+      "Version": "9"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1126/sciadv.adx1327).",
   "EthicsApprovals": [
-    "approved by the Institutional Review Board of Beijing Children\u2019s Hospital, Capital Medical University and the Institutional Review Board of State Key Laboratory of Cognitive Neuroscience and Learning, Beijing Normal University"
+    "Informed consent was obtained from infants’ parents, with experimental protocols approved by the Institutional Review Board of Beijing Children’s Hospital, Capital Medical University and the Institutional Review Board of State Key Laboratory of Cognitive Neuroscience and Learning, Beijing Normal University."
   ],
   "Funding": [
     "Ministry of Science and Technology of the People's Republic of China, 2021ZD0200500",
     "Ministry of Science and Technology of the People's Republic of China, 2023YFF1203504"
   ],
-  "Version": "1.0.20"
+  "Version": "1.0.21"
 }

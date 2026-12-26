@@ -2,9 +2,11 @@
 
 - conversion/scripts/: the fnirs_bids converter exactly as it was at commit ca02b73ce3 (the commit that wrote this tree; GeneratedBy in dataset_description.json), with this dataset's config (conversion/scripts/fnirs_bids/configs/dryad_10_5061_dryad_8kprr4z0t.json when one was used).
 - conversion/inputs/: the census/plan records the converter reads for this dataset (file list, formats, metadata).
-- conversion/run.sh: re-runs the conversion from sourcedata/dryad_10.5061_dryad.8kprr4z0t/ into a new directory (python + requirements.txt).
+- conversion/run.sh: re-runs the conversion into a new directory (python + requirements.txt). It expects the files of the Dryad release (https://doi.org/10.5061/dryad.8kprr4z0t) under sourcedata/dryad_10.5061_dryad.8kprr4z0t/; they are not included here and must be downloaded first.
 - pipeline/: gate, load-check, deposit, QC and enrich scripts used by the campaign.
 - review/: the code review of this conversion, its fix verification, gate report, load check and deposit verification.
-- qc/: unit check (units.json) and channel-distribution check (channels.json, recordings.tsv, PNG plots); see qc/README.
+- qc/: unit check (units.json) and channel-distribution check (channels.json, recordings.tsv); see qc/README.
 - processing/: config.py (MNE-BIDS-Pipeline-style settings) + fnirs_pipeline.py: one-command processing into derivatives/.
+- paper_match/: comparison of dataset values with the text of the paper.
+- track2/: record of the metadata enrichment sources.
 - summary.json: conversion summary written by the converter.
