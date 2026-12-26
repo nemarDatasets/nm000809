@@ -1,3 +1,8 @@
+1.0.22	2026-12-26
+  - Documented both Dryad archives, omitted images and workbook, cohort counts and nonpositive intensities in the README.
+  - Quoted parental consent and protocol approval from the published article. Completed the instrument and placement descriptions in all 110 recording sidecars.
+  - Corrected the source of the earlier paper comparison and removed computing environment details from the quality report. No recording changed.
+
 1.0.21	2026-12-26
   - README rewritten to describe the current files: statements about sourcedata/, which is no longer in the dataset, were removed; group counts, ethics statement and differences from the preprint were added.
   - SourceDatasets Version corrected to 9, the version number of the published Dryad release (was 1).

@@ -1,8 +1,8 @@
 # fNIRS and demographic data for 3- to 9-month infants with congenital sensorineural hearing loss
 
-Resting-state functional near-infrared spectroscopy (fNIRS) recordings acquired during sleep in infants aged 3 to 9 months, with congenital sensorineural hearing loss (SNHL) or typical development (TD). This is a BIDS-NIRS conversion of the public Dryad release cited below.
+Raw resting-state functional near-infrared spectroscopy (fNIRS) recordings acquired during sleep in infants aged 3 to 9 months, with congenital sensorineural hearing loss (SNHL) or typical development (TD). This is a BIDS-NIRS conversion of the public Dryad release cited below.
 
-Version 1.0.21
+Version 1.0.22
 
 ## Source
 
@@ -13,27 +13,30 @@ Version 1.0.21
 ## Contents
 
 - 110 subjects: 50 in group SNHL (`sub-hl*`) and 60 in group TD (`sub-td*`). There is one recording per subject and there are no sessions.
-- 110 SNIRF recordings, 19.5 hours in total. Every recording has 128 channels (64 source-detector pairs at 760 nm and 850 nm) sampled at 10 Hz.
+- 110 SNIRF recordings, 19.5069 hours in total. Every recording has 128 channels (64 source-detector pairs at 760 nm and 850 nm) sampled at 10 Hz.
 - The signals are the raw light intensities of the source `.nirs` files. No filtering or resampling was applied in the conversion.
 - The task label is `rest`: resting state during sleep. There are no event files or event markers.
-- Subject labels keep the codes of the Dryad release. `participants.tsv` gives the group of each subject.
+- Subject labels combine the group prefix with the numeric part of each Dryad recording label. `participants.tsv` gives the group of each subject.
 
-## Acquisition
+## Acquisition and interpretation
 
-Device: NirSmart (Huichuang, China), continuous wave. The eLife preprint describes a probe placed following the 10-20 system that covers frontal, temporal, parietal and occipital areas of both hemispheres.
+The study used a continuous-wave NirSmart instrument (Hui Chuang, China) at 10 Hz. The probe covered frontal, temporal, parietal and occipital regions of both hemispheres following the 10-20 system. The paper describes 24 sources and 16 detectors. The released geometry lists 24 sources and 18 detectors. The optode tables give the two-dimensional probe layout in millimetres. These coordinates describe the probe holder.
 
-Two values in the preprint differ from the released files. The files are kept as released:
+The published paper reports 52 SNHL and 60 TD participants and two exclusions during analysis. The earlier preprint reports 55 SNHL and 60 TD participants. Counts here follow the Dryad files. Both archives restart their numbering, so the group prefixes distinguish different infants. No participants were matched across groups.
 
-- The preprint reports 55 SNHL infants; the release holds 50. Both have 60 TD infants.
-- The preprint reports 16 detectors; the probe geometry in the files lists 18. Both have 24 sources and 64 source-detector pairs.
+In 55 recordings at least one intensity sample is zero or negative. Check affected channels before taking logarithms for optical density. The conversion preserves those samples. The processing scripts are optional and their outputs are outside this raw dataset.
 
 ## Ethics
 
-The eLife preprint of the study states: "Informed consent was obtained from infants’ parents, with experimental protocols approved by the Institutional Review Board of Beijing Children’s Hospital, Capital Medical University and the Institutional Review Board of State Key Laboratory of Cognitive Neuroscience and Learning, Beijing Normal University."
+Liu et al., [Science Advances, Materials and Methods, Participants](https://pmc.ncbi.nlm.nih.gov/articles/PMC12525836/)
 
-## Not included
+> Informed consent was obtained from infants’ parents, with experimental protocols (no. 2020-k-69) approved by the Institutional Review Board of Beijing Children’s Hospital, Capital Medical University and the Institutional Review Board of State Key Laboratory of Cognitive Neuroscience and Learning, Beijing Normal University.
 
-The source archives (`SNHL_nirs.zip`, `TD_nirs.zip`), `sub_info.xlsx` (group, ID, age and auditory brainstem response threshold), the reader script `read_nirs.py` and four software screenshots are not part of this version. They are available from the Dryad record. Earlier commits of this repository list these files.
+## Conversion scope
+
+All 50 recordings from `SNHL_nirs.zip` and all 60 from `TD_nirs.zip` were converted. The participant table contains only the BIDS label and group. The workbook `sub_info.xlsx` and its age and auditory brainstem response measurements are omitted.
+
+Earlier commits contain the original archives, four Dryad images, three quality-control plots, a workbook and a paper PDF. The current tree excludes those files and the archives’ macOS metadata. The Dryad images illustrate software, a signal plot and terminal output. Two show a coded example filename. The three quality-control plots summarize channel and signal quality. None of the seven images shows a participant face or name. The original Dryad README and reader script are available from the source record.
 
 ## Directory layout
 

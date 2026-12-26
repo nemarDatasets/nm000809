@@ -38,11 +38,11 @@
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1126/sciadv.adx1327).",
   "EthicsApprovals": [
-    "Informed consent was obtained from infants’ parents, with experimental protocols approved by the Institutional Review Board of Beijing Children’s Hospital, Capital Medical University and the Institutional Review Board of State Key Laboratory of Cognitive Neuroscience and Learning, Beijing Normal University."
+    "Informed consent was obtained from infants’ parents, with experimental protocols (no. 2020-k-69) approved by the Institutional Review Board of Beijing Children’s Hospital, Capital Medical University and the Institutional Review Board of State Key Laboratory of Cognitive Neuroscience and Learning, Beijing Normal University."
   ],
   "Funding": [
     "Ministry of Science and Technology of the People's Republic of China, 2021ZD0200500",
     "Ministry of Science and Technology of the People's Republic of China, 2023YFF1203504"
   ],
-  "Version": "1.0.21"
+  "Version": "1.0.22"
 }

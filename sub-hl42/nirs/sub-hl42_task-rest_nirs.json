@@ -6,7 +6,7 @@
   "NIRSDetectorOptodeCount": 18,
   "RecordingDuration": 619.0,
   "RecordingType": "continuous",
-  "Manufacturer": "Huichuang",
+  "Manufacturer": "Hui Chuang",
   "ManufacturersModelName": "NirSmart",
-  "NIRSPlacementScheme": "montage relative to the 10-20 system, over frontal, temporal, parietal (see README)"
+  "NIRSPlacementScheme": "Bilateral frontal, temporal, parietal and occipital coverage following the 10-20 system, referenced to the external auditory canals, inion and vertex."
 }

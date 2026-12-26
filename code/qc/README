@@ -1,9 +1,11 @@
 # Quality checks (qc.py)
 
+These results precede the probe geometry correction described in CHANGES. The short-channel counts below reflect the original coordinate units. Use the current optode tables to compute distances.
+
 ## Units (units.json)
 
 - Verdict: OK (110 of 110 recordings read).
-- raw: NOTE in 110 recordings; declared units channels.tsv {"n/a": 14080}, SNIRF {"none": 14080}; median channel SD 0.994874; 5% of channels have non-positive samples, 2% a median <= 0 (dark / disconnected channels or a device offset; most channels positive); 8% of channels have non-positive samples, 2% a median <= 0 (dark / disconnected channels or a device offset; most channels positive)
+- raw: NOTE in 15 recordings and OK in 95 recordings; declared units channels.tsv {"n/a": 14080}, SNIRF {"none": 14080}; median channel SD 0.994874; 5% of channels have non-positive samples, 2% a median <= 0 (dark / disconnected channels or a device offset; most channels positive); 8% of channels have non-positive samples, 2% a median <= 0 (dark / disconnected channels or a device offset; most channels positive)
 - Sampling: sidecar SamplingFrequency {"10.0": 110}; 0 recordings differ >1% from the SNIRF time vector; time unit {"s": 110}.
 - Events: 0 events in 0 events.tsv; 0 after the end, 0 before the start; onset units suspect: {}.
 - Declared units are kept as released: a unit is only corrected when the source states it; otherwise "unit as released, not stated".

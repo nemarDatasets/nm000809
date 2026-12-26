@@ -12,14 +12,14 @@
  },
  "document": {
   "k": 0,
-  "doi": "10.1126/sciadv.adx1327",
-  "title": "Developmental alterations in brain network asymmetry in 3- to 9-month infants with congenital sensorineural hearing loss",
+  "doi": "10.7554/eLife.88995.1",
+  "title": "Developmental Alterations in Brain Network Asymmetry in 3- to 9-Month Infants with Congenital Sensorineural Hearing Loss",
   "source_kind": "deposit sourcedata/paper copy (PDF)",
   "source_url": "https://github.com/elifesciences/enhanced-preprints-data/raw/master/data/88995/v1/88995-v1.pdf",
   "indexed_text": "text/nm000809__0.txt",
-  "kind": "paper",
+  "kind": "reviewed preprint",
   "first_author": "Guangfang Liu",
-  "year": 2025,
+  "year": 2023,
   "licence_of_this_copy": "CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.",
   "plain_text": "text/nm000809.txt",
   "meta": "text/nm000809.metadata.json"
@@ -37,11 +37,11 @@
    },
    {
     "what": "N",
-    "paper": "55 SNHL + 60 TD infants in the fetched eLife preprint text (the Science Advances version, per the deposit README, has 52 SNHL)",
+    "paper": "55 SNHL + 60 TD infants in the fetched eLife preprint text (the Science Advances version, per the published article, has 52 SNHL)",
     "deposit": "110 sub-* folders (TD 60, SNHL 50), 110 snirf",
     "quote": "We addressed this issue by recruiting 55 infants with congenital sensorineural hearing loss (SNHL) and 60 typically developing (TD) controls.",
     "location": "page 1",
-    "source": "https://github.com/elifesciences/enhanced-preprints-data/raw/master/data/88995/v1/88995-v1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1126/sciadv.adx1327; page 1, paragraph 0 of text/nm000809__0.txt]"
+    "source": "https://github.com/elifesciences/enhanced-preprints-data/raw/master/data/88995/v1/88995-v1.pdf [deposit sourcedata/paper copy (PDF); preprint doi:10.7554/eLife.88995.1; page 1, paragraph 0 of text/nm000809__0.txt]"
    },
    {
     "what": "task",
@@ -49,7 +49,7 @@
     "deposit": "TaskName rest",
     "quote": "For each infant, fNIRS data were collected for approximately eleven minutes while the infant was asleep.",
     "location": "page 13",
-    "source": "https://github.com/elifesciences/enhanced-preprints-data/raw/master/data/88995/v1/88995-v1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1126/sciadv.adx1327; page 13, paragraph 56 of text/nm000809__0.txt]"
+    "source": "https://github.com/elifesciences/enhanced-preprints-data/raw/master/data/88995/v1/88995-v1.pdf [deposit sourcedata/paper copy (PDF); preprint doi:10.7554/eLife.88995.1; page 13, paragraph 56 of text/nm000809__0.txt]"
    },
    {
     "what": "device",
@@ -57,7 +57,7 @@
     "deposit": "atlas Huichuang NirSmart; 10 Hz; 24 sources, 18 detectors, 64 pairs; 760/850",
     "quote": "A continuous wave near-infrared optical imaging instrument (NirSmart, Hui Chuang, China) with a sampling rate of 10 Hz",
     "location": "page 13",
-    "source": "https://github.com/elifesciences/enhanced-preprints-data/raw/master/data/88995/v1/88995-v1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1126/sciadv.adx1327; page 13, paragraph 54 of text/nm000809__0.txt]"
+    "source": "https://github.com/elifesciences/enhanced-preprints-data/raw/master/data/88995/v1/88995-v1.pdf [deposit sourcedata/paper copy (PDF); preprint doi:10.7554/eLife.88995.1; page 13, paragraph 54 of text/nm000809__0.txt]"
    },
    {
     "what": "authors",
@@ -80,7 +80,7 @@
     "value": "Huichuang",
     "quote": "A continuous wave near-infrared optical imaging instrument (NirSmart, Hui Chuang, China) with a sampling rate of 10 Hz",
     "location": "page 13",
-    "source": "https://github.com/elifesciences/enhanced-preprints-data/raw/master/data/88995/v1/88995-v1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1126/sciadv.adx1327; page 13, paragraph 54 of text/nm000809__0.txt]"
+    "source": "https://github.com/elifesciences/enhanced-preprints-data/raw/master/data/88995/v1/88995-v1.pdf [deposit sourcedata/paper copy (PDF); preprint doi:10.7554/eLife.88995.1; page 13, paragraph 54 of text/nm000809__0.txt]"
    },
    "verdict": "fill"
   },
@@ -91,7 +91,7 @@
     "value": "NirSmart",
     "quote": "A continuous wave near-infrared optical imaging instrument (NirSmart, Hui Chuang, China) with a sampling rate of 10 Hz",
     "location": "page 13",
-    "source": "https://github.com/elifesciences/enhanced-preprints-data/raw/master/data/88995/v1/88995-v1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1126/sciadv.adx1327; page 13, paragraph 54 of text/nm000809__0.txt]"
+    "source": "https://github.com/elifesciences/enhanced-preprints-data/raw/master/data/88995/v1/88995-v1.pdf [deposit sourcedata/paper copy (PDF); preprint doi:10.7554/eLife.88995.1; page 13, paragraph 54 of text/nm000809__0.txt]"
    },
    "verdict": "fill"
   },
@@ -111,7 +111,7 @@
     ],
     "quote": "by using two wavelengths of light, 760 nm and 850 nm",
     "location": "page 13",
-    "source": "https://github.com/elifesciences/enhanced-preprints-data/raw/master/data/88995/v1/88995-v1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1126/sciadv.adx1327; page 13, paragraph 54 of text/nm000809__0.txt]"
+    "source": "https://github.com/elifesciences/enhanced-preprints-data/raw/master/data/88995/v1/88995-v1.pdf [deposit sourcedata/paper copy (PDF); preprint doi:10.7554/eLife.88995.1; page 13, paragraph 54 of text/nm000809__0.txt]"
    },
    "verdict": "agree"
   },
@@ -125,7 +125,7 @@
     "value": 10,
     "quote": "A continuous wave near-infrared optical imaging instrument (NirSmart, Hui Chuang, China) with a sampling rate of 10 Hz",
     "location": "page 13",
-    "source": "https://github.com/elifesciences/enhanced-preprints-data/raw/master/data/88995/v1/88995-v1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1126/sciadv.adx1327; page 13, paragraph 54 of text/nm000809__0.txt]"
+    "source": "https://github.com/elifesciences/enhanced-preprints-data/raw/master/data/88995/v1/88995-v1.pdf [deposit sourcedata/paper copy (PDF); preprint doi:10.7554/eLife.88995.1; page 13, paragraph 54 of text/nm000809__0.txt]"
    },
    "verdict": "agree"
   },
@@ -139,7 +139,7 @@
     "value": 24,
     "quote": "The probe array was composed of 24 sources and 16 detectors interlacing at the nearest distance of 3 cm, generating a total of 64 measurement channels",
     "location": "page 13",
-    "source": "https://github.com/elifesciences/enhanced-preprints-data/raw/master/data/88995/v1/88995-v1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1126/sciadv.adx1327; page 13, paragraph 54 of text/nm000809__0.txt]"
+    "source": "https://github.com/elifesciences/enhanced-preprints-data/raw/master/data/88995/v1/88995-v1.pdf [deposit sourcedata/paper copy (PDF); preprint doi:10.7554/eLife.88995.1; page 13, paragraph 54 of text/nm000809__0.txt]"
    },
    "verdict": "agree"
   },
@@ -153,7 +153,7 @@
     "value": 16,
     "quote": "The probe array was composed of 24 sources and 16 detectors interlacing at the nearest distance of 3 cm, generating a total of 64 measurement channels",
     "location": "page 13",
-    "source": "https://github.com/elifesciences/enhanced-preprints-data/raw/master/data/88995/v1/88995-v1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1126/sciadv.adx1327; page 13, paragraph 54 of text/nm000809__0.txt]"
+    "source": "https://github.com/elifesciences/enhanced-preprints-data/raw/master/data/88995/v1/88995-v1.pdf [deposit sourcedata/paper copy (PDF); preprint doi:10.7554/eLife.88995.1; page 13, paragraph 54 of text/nm000809__0.txt]"
    },
    "verdict": "disagree",
    "note": "deposit probe lists 18 detectors"
@@ -168,7 +168,7 @@
     "value": 64,
     "quote": "The probe array was composed of 24 sources and 16 detectors interlacing at the nearest distance of 3 cm, generating a total of 64 measurement channels",
     "location": "page 13",
-    "source": "https://github.com/elifesciences/enhanced-preprints-data/raw/master/data/88995/v1/88995-v1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1126/sciadv.adx1327; page 13, paragraph 54 of text/nm000809__0.txt]"
+    "source": "https://github.com/elifesciences/enhanced-preprints-data/raw/master/data/88995/v1/88995-v1.pdf [deposit sourcedata/paper copy (PDF); preprint doi:10.7554/eLife.88995.1; page 13, paragraph 54 of text/nm000809__0.txt]"
    },
    "verdict": "agree"
   },
@@ -179,7 +179,7 @@
     "value": 30,
     "quote": "24 sources and 16 detectors interlacing at the nearest distance of 3 cm",
     "location": "page 13",
-    "source": "https://github.com/elifesciences/enhanced-preprints-data/raw/master/data/88995/v1/88995-v1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1126/sciadv.adx1327; page 13, paragraph 54 of text/nm000809__0.txt]"
+    "source": "https://github.com/elifesciences/enhanced-preprints-data/raw/master/data/88995/v1/88995-v1.pdf [deposit sourcedata/paper copy (PDF); preprint doi:10.7554/eLife.88995.1; page 13, paragraph 54 of text/nm000809__0.txt]"
    },
    "verdict": "fill"
   },
@@ -195,7 +195,7 @@
     ],
     "quote": "generating a total of 64 measurement channels covering the frontal, temporal, parietal, and occipital areas of each hemisphere",
     "location": "page 13",
-    "source": "https://github.com/elifesciences/enhanced-preprints-data/raw/master/data/88995/v1/88995-v1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1126/sciadv.adx1327; page 13, paragraph 54 of text/nm000809__0.txt]"
+    "source": "https://github.com/elifesciences/enhanced-preprints-data/raw/master/data/88995/v1/88995-v1.pdf [deposit sourcedata/paper copy (PDF); preprint doi:10.7554/eLife.88995.1; page 13, paragraph 54 of text/nm000809__0.txt]"
    },
    "verdict": "fill",
    "note": "both hemispheres"
@@ -210,7 +210,7 @@
     "value": "10-20",
     "quote": "The probe array was symmetrically positioned on the infants’ scalp following the 10–20 system, with reference to the external auditory canals, inion, and vertex as landmarks.",
     "location": "page 13",
-    "source": "https://github.com/elifesciences/enhanced-preprints-data/raw/master/data/88995/v1/88995-v1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1126/sciadv.adx1327; page 13, paragraph 56 of text/nm000809__0.txt]"
+    "source": "https://github.com/elifesciences/enhanced-preprints-data/raw/master/data/88995/v1/88995-v1.pdf [deposit sourcedata/paper copy (PDF); preprint doi:10.7554/eLife.88995.1; page 13, paragraph 56 of text/nm000809__0.txt]"
    },
    "verdict": "fill"
   },
@@ -225,7 +225,7 @@
     ],
     "quote": "following the 10–20 system, with reference to the external auditory canals, inion, and vertex as landmarks",
     "location": "page 13",
-    "source": "https://github.com/elifesciences/enhanced-preprints-data/raw/master/data/88995/v1/88995-v1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1126/sciadv.adx1327; page 13, paragraph 56 of text/nm000809__0.txt]"
+    "source": "https://github.com/elifesciences/enhanced-preprints-data/raw/master/data/88995/v1/88995-v1.pdf [deposit sourcedata/paper copy (PDF); preprint doi:10.7554/eLife.88995.1; page 13, paragraph 56 of text/nm000809__0.txt]"
    },
    "verdict": "fill"
   },
@@ -236,7 +236,7 @@
     "value": "MRI coregistration with vitamin E capsule markers on one 6-month-old infant",
     "quote": "To validate the position of the probes on the scalp, a structural MR image (MRI) was acquired from a 6-month-old infant wearing probe arrays with vitamin E capsules.",
     "location": "page 13",
-    "source": "https://github.com/elifesciences/enhanced-preprints-data/raw/master/data/88995/v1/88995-v1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1126/sciadv.adx1327; page 13, paragraph 56 of text/nm000809__0.txt]"
+    "source": "https://github.com/elifesciences/enhanced-preprints-data/raw/master/data/88995/v1/88995-v1.pdf [deposit sourcedata/paper copy (PDF); preprint doi:10.7554/eLife.88995.1; page 13, paragraph 56 of text/nm000809__0.txt]"
    },
    "verdict": "fill"
   },
@@ -250,7 +250,7 @@
     "value": 115,
     "quote": "We addressed this issue by recruiting 55 infants with congenital sensorineural hearing loss (SNHL) and 60 typically developing (TD) controls.",
     "location": "page 1",
-    "source": "https://github.com/elifesciences/enhanced-preprints-data/raw/master/data/88995/v1/88995-v1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1126/sciadv.adx1327; page 1, paragraph 0 of text/nm000809__0.txt]"
+    "source": "https://github.com/elifesciences/enhanced-preprints-data/raw/master/data/88995/v1/88995-v1.pdf [deposit sourcedata/paper copy (PDF); preprint doi:10.7554/eLife.88995.1; page 1, paragraph 0 of text/nm000809__0.txt]"
    },
    "verdict": "disagree",
    "note": "55 SNHL + 60 TD in the eLife preprint text (another sentence says 105 infants); deposit holds 110 (50 SNHL + 60 TD)"
@@ -264,7 +264,7 @@
     },
     "quote": "The mean age of congenital SNHL infants was 5.83 months in our study",
     "location": "page 10",
-    "source": "https://github.com/elifesciences/enhanced-preprints-data/raw/master/data/88995/v1/88995-v1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1126/sciadv.adx1327; page 10, paragraph 44 of text/nm000809__0.txt]"
+    "source": "https://github.com/elifesciences/enhanced-preprints-data/raw/master/data/88995/v1/88995-v1.pdf [deposit sourcedata/paper copy (PDF); preprint doi:10.7554/eLife.88995.1; page 10, paragraph 44 of text/nm000809__0.txt]"
    },
    "verdict": "fill"
   },
@@ -278,7 +278,7 @@
     ],
     "quote": "Fifty-five congenital SNHL infants aged 3 to 9 months and 60 age- and gender-matched TD infants participated in this study.",
     "location": "page 11",
-    "source": "https://github.com/elifesciences/enhanced-preprints-data/raw/master/data/88995/v1/88995-v1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1126/sciadv.adx1327; page 11, paragraph 48 of text/nm000809__0.txt]"
+    "source": "https://github.com/elifesciences/enhanced-preprints-data/raw/master/data/88995/v1/88995-v1.pdf [deposit sourcedata/paper copy (PDF); preprint doi:10.7554/eLife.88995.1; page 11, paragraph 48 of text/nm000809__0.txt]"
    },
    "verdict": "fill"
   },
@@ -289,7 +289,7 @@
     "value": "months",
     "quote": "Fifty-five congenital SNHL infants aged 3 to 9 months",
     "location": "page 11",
-    "source": "https://github.com/elifesciences/enhanced-preprints-data/raw/master/data/88995/v1/88995-v1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1126/sciadv.adx1327; page 11, paragraph 48 of text/nm000809__0.txt]"
+    "source": "https://github.com/elifesciences/enhanced-preprints-data/raw/master/data/88995/v1/88995-v1.pdf [deposit sourcedata/paper copy (PDF); preprint doi:10.7554/eLife.88995.1; page 11, paragraph 48 of text/nm000809__0.txt]"
    },
    "verdict": "fill"
   },
@@ -303,7 +303,7 @@
     ],
     "quote": "Fifty-five congenital SNHL infants aged 3 to 9 months and 60 age- and gender-matched TD infants participated in this study.",
     "location": "page 11",
-    "source": "https://github.com/elifesciences/enhanced-preprints-data/raw/master/data/88995/v1/88995-v1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1126/sciadv.adx1327; page 11, paragraph 48 of text/nm000809__0.txt]"
+    "source": "https://github.com/elifesciences/enhanced-preprints-data/raw/master/data/88995/v1/88995-v1.pdf [deposit sourcedata/paper copy (PDF); preprint doi:10.7554/eLife.88995.1; page 11, paragraph 48 of text/nm000809__0.txt]"
    },
    "verdict": "fill"
   }
@@ -316,14 +316,14 @@
    ],
    "quote": "approved by the Institutional Review Board of Beijing Children’s Hospital, Capital Medical University and the Institutional Review Board of State Key Laboratory of Cognitive Neuroscience and Learning, Beijing Normal University",
    "location": "page 11",
-   "source": "https://github.com/elifesciences/enhanced-preprints-data/raw/master/data/88995/v1/88995-v1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1126/sciadv.adx1327; page 11, paragraph 48 of text/nm000809__0.txt]"
+   "source": "https://github.com/elifesciences/enhanced-preprints-data/raw/master/data/88995/v1/88995-v1.pdf [deposit sourcedata/paper copy (PDF); preprint doi:10.7554/eLife.88995.1; page 11, paragraph 48 of text/nm000809__0.txt]"
   },
   "protocol_number": null,
   "consent": {
    "value": "informed consent from the infants' parents",
    "quote": "Informed consent was obtained from infants’ parents",
    "location": "page 11",
-   "source": "https://github.com/elifesciences/enhanced-preprints-data/raw/master/data/88995/v1/88995-v1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1126/sciadv.adx1327; page 11, paragraph 48 of text/nm000809__0.txt]"
+   "source": "https://github.com/elifesciences/enhanced-preprints-data/raw/master/data/88995/v1/88995-v1.pdf [deposit sourcedata/paper copy (PDF); preprint doi:10.7554/eLife.88995.1; page 11, paragraph 48 of text/nm000809__0.txt]"
   }
  },
  "name_check": {
