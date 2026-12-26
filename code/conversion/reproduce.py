@@ -19,7 +19,17 @@ def reroot(x):
         return {k: reroot(v) for k, v in x.items()}
     return x
 plan = reroot(plan); row = reroot(row)
-meas = reroot(json.load(open(os.path.join(a.inputs, 'census_measure.json'))))
+import zipfile, re
+meas = {'recordings': []}
+for group, expected in [('SNHL', 50), ('TD', 60)]:
+    archive = group + '_nirs.zip'
+    with zipfile.ZipFile(os.path.join(src, archive)) as z:
+        items = [i for i in z.infolist() if re.fullmatch(group + r'_nirs/sub[0-9]+[.]nirs', i.filename)]
+        if len(set(i.filename for i in items)) != expected or len(items) != expected:
+            raise ValueError('Unexpected Dryad recording count in ' + archive)
+        for item in items:
+            meas['recordings'].append(dict(format='nirs', path=archive + '!' + item.filename, size=item.file_size, fp=None))
+
 C.load_plan = lambda pid: plan
 C.load_row = lambda cid: row
 C.load_measure = lambda cid: meas
