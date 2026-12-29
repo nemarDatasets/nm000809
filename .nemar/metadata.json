@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS and demographic data for 3- to 9-month infants with congenital sensorineural hearing loss",
-  "description": "Raw resting-state functional near-infrared spectroscopy (fNIRS) recordings acquired during sleep from 110 infants aged 3 to 9 months, 50 with congenital sensorineural hearing loss and 60 typically developing. Data are 128-channel continuous-wave recordings sampled at 10 Hz and cover frontal, temporal, parietal and occipital regions of both hemispheres. The dataset is a BIDS-NIRS conversion of a public Dryad release and includes channel quality annotations. It supports study of developmental alterations in brain networks associated with early hearing loss.",
-  "methods_description": "Resting-state fNIRS was recorded during sleep with a continuous-wave NirSmart instrument (Hui Chuang, China) at 10 Hz, using 760 and 850 nm wavelengths. The probe covered both hemispheres following the 10-20 system, with 24 sources and 18 detectors in the released geometry. Raw light intensities were converted to SNIRF without filtering or resampling. Channels were audited for constant, saturated, partial-flat and low-light behavior and marked bad where appropriate.",
+  "description": "Raw resting-state functional near-infrared spectroscopy (fNIRS) recordings acquired during sleep from 110 infants aged 3 to 9 months, 50 with congenital sensorineural hearing loss and 60 typically developing. The dataset is a BIDS-NIRS conversion of a public Dryad release. It supports studies of early brain network development and asymmetry in infants with hearing loss.",
+  "methods_description": "Data were recorded with a continuous-wave NirSmart instrument at 10 Hz, using 128 channels (760 and 850 nm) over frontal, temporal, parietal and occipital regions following the 10-20 system. Recordings were made during sleep, and the raw light intensities were converted to SNIRF without filtering or resampling. Channel quality was audited and bad channels were flagged in the channels tables.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -16,7 +16,9 @@
     "Hu, Zhenyan": {
       "orcid": "0000-0002-2887-7141"
     },
-    "Liu, Yidi": {},
+    "Liu, Yidi": {
+      "orcid": "0009-0008-8346-7445"
+    },
     "Huo, Endi": {},
     "Bortfeld, Heather": {
       "orcid": "0000-0002-3545-5449"
@@ -44,7 +46,7 @@
       "term": "fNIRS"
     },
     {
-      "term": "infant"
+      "term": "infants"
     },
     {
       "term": "congenital sensorineural hearing loss"
@@ -59,11 +61,6 @@
       "term": "Hearing Loss, Sensorineural",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D006319"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -109,7 +106,7 @@
     "nirs"
   ],
   "sizes": [
-    "1.21 GB (120 files)"
+    "727 MB (111 files)"
   ],
   "formats": [
     ".html",
@@ -122,5 +119,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "e8ac633103e9e3078b6c14a91e1c29d08ffe6d414fd344e58c76a44076f90f96"
+  "source_hash": "a12c87a3757ec5e7ec0a85ba89b57310dba35b33a42d67af8e8243d9250a9114"
 }
