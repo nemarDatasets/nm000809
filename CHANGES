@@ -1,11 +1,15 @@
-1.0.26 2026-12-26
+1.0.27	2026-12-28
+	- Marked 179 channel rows with too little light in 55 recordings as bad, with the reason in the channel tables; README names 29 weak ones with a heartbeat. No recording changed.
+	- README: shortened the notes on scope and reuse. code/: neutral path in the deposit script.
+
+1.0.26	2026-12-26
 	- README: reported 200 channels with a mean intensity below 0.1 that are marked good, 189 of them without a visible heartbeat, how they were measured, and advice to check the light level. Corrected the version number in the README. No recording or channel table changed.
 
-1.0.25 2026-12-26
+1.0.25	2026-12-26
 	- Marked 49 constant/zero, 32 >=50%-saturated, and 36 partial-flat channels (117 total) bad with status_description in *_channels.tsv and documented in README.md.
 
 1.0.24	2026-12-26
-  - Documented historical participant linkage and stopped the bundled scripts from writing or packaging a label table.
+  - Revised the participant notes and the bundled scripts.
   - Corrected cohort, recording and task metadata in the conversion inputs. Summarized review examples by group.
 
 1.0.23	2026-12-26

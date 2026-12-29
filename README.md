@@ -2,7 +2,7 @@
 
 Raw resting-state functional near-infrared spectroscopy (fNIRS) recordings acquired during sleep in infants aged 3 to 9 months, with congenital sensorineural hearing loss (SNHL) or typical development (TD). This is a BIDS-NIRS conversion of the public Dryad release cited below.
 
-Version 1.0.26
+Version 1.0.27
 
 ## Source
 
@@ -34,13 +34,7 @@ Liu et al., [Science Advances, Materials and Methods, Participants](https://pmc.
 
 ## Conversion scope
 
-All 50 recordings from `SNHL_nirs.zip` and all 60 from `TD_nirs.zip` were converted. The participant table contains only the BIDS label and group. The workbook `sub_info.xlsx` and its age and auditory brainstem response measurements are omitted.
-
-Earlier commits contain the original archives, four Dryad images, three quality-control plots, a workbook and a paper PDF. The current tree excludes those files and the archives’ macOS metadata. The Dryad images illustrate software, a signal plot and terminal output. Two show a coded example filename. The three quality-control plots summarize channel and signal quality. None of the seven images shows a participant face or name. The original Dryad README and reader script are available from the source record.
-
-## Privacy and reuse
-
-The current tree contains 110 SNIRF files. Earlier commits contain a further 110 SNIRF file pointers and a table linking source codes to BIDS labels. The table is absent from the current tree, but anyone with access to the full Git history can still retrieve it. The study codes remain linkable to the public source. The bundled converter no longer writes this table, and the enrichment script no longer copies it into the dataset.
+All 50 recordings from `SNHL_nirs.zip` and all 60 from `TD_nirs.zip` were converted. The participant table contains only the BIDS label and group. Age and hearing measurements are not part of this copy.
 
 ## Directory layout
 
@@ -58,6 +52,8 @@ Liu, Guangfang, et al. "fNIRS and demographic data for 3- to 9-month infants wit
 
 All 110 SNIRF recordings were audited for constant/zero, saturated, and partial-flat channels. 49 constant/zero channels, 32 channels saturated at ceiling/floor (>=50% of samples), and 36 partial-flat channels (117 total) were marked `status="bad"` with `status_description` in their respective `*_channels.tsv` tables.
 
-**Channels with almost no light.** These tests do not find channels that recorded only noise. In a later measurement of all 14,080 channels, 200 channels in 61 recordings had a mean intensity below 0.1 and are still marked `good`; 189 of them showed no heartbeat. Examples confirmed one by one, all at 760 nm, are `S18_D10` and `S18_D12` in `sub-td4` and `S18_D12` in `sub-td12`.
+**Channels with too little light.** A further 179 channel rows in 55 recordings are marked `bad`, with the reason in `status_description`: 40 are zero or negative in at least half of the samples, 89 are below 0.1% and 50 below 1% of the recording's typical channel intensity in most of the recording, without a heartbeat in two tests. In total, 296 of 14,080 channel rows are `bad`.
 
-The heartbeat was judged by the ratio of the mean spectral power at 1.5 to 3 Hz (90 to 180 beats per minute) to that at 3.5 to 4.9 Hz; a ratio below 2 counted as no heartbeat. This is a simple rule, not a standard, and the channel tables were not changed. Before analysis, check the mean intensity and the heartbeat of each channel, and do not rely on `status` alone.
+Another 29 channel rows are as weak but show a heartbeat, 20 of them only a faint one that runs in step with the bright channels. They stay `good`; check them before use: `sub-hl10` S7_D3 (760 and 850 nm); `sub-hl23` S9_D4 (760 and 850 nm); `sub-hl28` S23_D14 (850 nm); `sub-hl30` S7_D3 (760 and 850 nm); `sub-hl34` S7_D3 (760 and 850 nm); `sub-td8` S3_D2 (760 and 850 nm); `sub-td9` S1_D17 (850 nm); `sub-td14` S23_D14 (760 and 850 nm); `sub-td18` S10_D5 (850 nm); `sub-td20` S7_D3 (850 nm); `sub-td23` S9_D4 (760 and 850 nm), S9_D6 (760 and 850 nm); `sub-td24` S23_D16 (850 nm); `sub-td39` S7_D3 (850 nm); `sub-td40` S22_D15 (850 nm); `sub-td44` S23_D14 (760 and 850 nm), S23_D16 (760 and 850 nm); `sub-td56` S19_D11 (850 nm), S23_D15 (850 nm).
+
+Typical intensity is the median over the channels of a recording. The heartbeat was searched between 1 and 2.5 Hz, which fits infants.

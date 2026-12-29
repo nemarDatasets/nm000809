@@ -119,8 +119,8 @@ S20_D13 850	NIRSCWAMPLITUDE	S20	D13	850.0	n/a	good	n/a
 S20_D14 850	NIRSCWAMPLITUDE	S20	D14	850.0	n/a	good	n/a
 S21_D12 850	NIRSCWAMPLITUDE	S21	D12	850.0	n/a	good	n/a
 S21_D14 850	NIRSCWAMPLITUDE	S21	D14	850.0	n/a	good	n/a
-S22_D13 850	NIRSCWAMPLITUDE	S22	D13	850.0	n/a	good	n/a
-S22_D15 850	NIRSCWAMPLITUDE	S22	D15	850.0	n/a	good	n/a
+S22_D13 850	NIRSCWAMPLITUDE	S22	D13	850.0	n/a	bad	too little light: below 1% of the typical channel intensity in most of the recording, no heartbeat
+S22_D15 850	NIRSCWAMPLITUDE	S22	D15	850.0	n/a	bad	too little light: below 1% of the typical channel intensity in most of the recording, no heartbeat
 S23_D13 850	NIRSCWAMPLITUDE	S23	D13	850.0	n/a	good	n/a
 S23_D14 850	NIRSCWAMPLITUDE	S23	D14	850.0	n/a	good	n/a
 S23_D15 850	NIRSCWAMPLITUDE	S23	D15	850.0	n/a	bad	saturated ceiling/floor >=50% (hi=0.90, lo=0.00)

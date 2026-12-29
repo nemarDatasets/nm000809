@@ -45,8 +45,8 @@ S17_D9 760	NIRSCWAMPLITUDE	S17	D9	760.0	n/a	good	n/a
 S17_D10 760	NIRSCWAMPLITUDE	S17	D10	760.0	n/a	good	n/a
 S17_D11 760	NIRSCWAMPLITUDE	S17	D11	760.0	n/a	good	n/a
 S17_D12 760	NIRSCWAMPLITUDE	S17	D12	760.0	n/a	good	n/a
-S18_D10 760	NIRSCWAMPLITUDE	S18	D10	760.0	n/a	good	n/a
-S18_D12 760	NIRSCWAMPLITUDE	S18	D12	760.0	n/a	good	n/a
+S18_D10 760	NIRSCWAMPLITUDE	S18	D10	760.0	n/a	bad	almost no light: below 0.1% of the typical channel intensity in most of the recording, no heartbeat
+S18_D12 760	NIRSCWAMPLITUDE	S18	D12	760.0	n/a	bad	almost no light: below 0.1% of the typical channel intensity in most of the recording, no heartbeat
 S19_D11 760	NIRSCWAMPLITUDE	S19	D11	760.0	n/a	good	n/a
 S19_D13 760	NIRSCWAMPLITUDE	S19	D13	760.0	n/a	good	n/a
 S20_D11 760	NIRSCWAMPLITUDE	S20	D11	760.0	n/a	good	n/a
@@ -61,7 +61,7 @@ S23_D13 760	NIRSCWAMPLITUDE	S23	D13	760.0	n/a	good	n/a
 S23_D14 760	NIRSCWAMPLITUDE	S23	D14	760.0	n/a	good	n/a
 S23_D15 760	NIRSCWAMPLITUDE	S23	D15	760.0	n/a	good	n/a
 S23_D16 760	NIRSCWAMPLITUDE	S23	D16	760.0	n/a	good	n/a
-S24_D14 760	NIRSCWAMPLITUDE	S24	D14	760.0	n/a	good	n/a
+S24_D14 760	NIRSCWAMPLITUDE	S24	D14	760.0	n/a	bad	almost no light: below 0.1% of the typical channel intensity in most of the recording, no heartbeat
 S24_D16 760	NIRSCWAMPLITUDE	S24	D16	760.0	n/a	good	n/a
 S1_D1 850	NIRSCWAMPLITUDE	S1	D1	850.0	n/a	good	n/a
 S1_D17 850	NIRSCWAMPLITUDE	S1	D17	850.0	n/a	good	n/a
@@ -125,5 +125,5 @@ S23_D13 850	NIRSCWAMPLITUDE	S23	D13	850.0	n/a	good	n/a
 S23_D14 850	NIRSCWAMPLITUDE	S23	D14	850.0	n/a	good	n/a
 S23_D15 850	NIRSCWAMPLITUDE	S23	D15	850.0	n/a	good	n/a
 S23_D16 850	NIRSCWAMPLITUDE	S23	D16	850.0	n/a	good	n/a
-S24_D14 850	NIRSCWAMPLITUDE	S24	D14	850.0	n/a	good	n/a
+S24_D14 850	NIRSCWAMPLITUDE	S24	D14	850.0	n/a	bad	almost no light: below 0.1% of the typical channel intensity in most of the recording, no heartbeat
 S24_D16 850	NIRSCWAMPLITUDE	S24	D16	850.0	n/a	good	n/a

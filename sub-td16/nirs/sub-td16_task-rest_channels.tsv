@@ -45,8 +45,8 @@ S17_D9 760	NIRSCWAMPLITUDE	S17	D9	760.0	n/a	good	n/a
 S17_D10 760	NIRSCWAMPLITUDE	S17	D10	760.0	n/a	good	n/a
 S17_D11 760	NIRSCWAMPLITUDE	S17	D11	760.0	n/a	good	n/a
 S17_D12 760	NIRSCWAMPLITUDE	S17	D12	760.0	n/a	good	n/a
-S18_D10 760	NIRSCWAMPLITUDE	S18	D10	760.0	n/a	good	n/a
-S18_D12 760	NIRSCWAMPLITUDE	S18	D12	760.0	n/a	good	n/a
+S18_D10 760	NIRSCWAMPLITUDE	S18	D10	760.0	n/a	bad	too little light: below 1% of the typical channel intensity in most of the recording, no heartbeat
+S18_D12 760	NIRSCWAMPLITUDE	S18	D12	760.0	n/a	bad	almost no light: below 0.1% of the typical channel intensity in most of the recording, no heartbeat
 S19_D11 760	NIRSCWAMPLITUDE	S19	D11	760.0	n/a	good	n/a
 S19_D13 760	NIRSCWAMPLITUDE	S19	D13	760.0	n/a	good	n/a
 S20_D11 760	NIRSCWAMPLITUDE	S20	D11	760.0	n/a	good	n/a

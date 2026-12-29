@@ -1,6 +1,6 @@
 name	type	source	detector	wavelength_nominal	units	status	status_description
-S1_D1 760	NIRSCWAMPLITUDE	S1	D1	760.0	n/a	good	n/a
-S1_D17 760	NIRSCWAMPLITUDE	S1	D17	760.0	n/a	good	n/a
+S1_D1 760	NIRSCWAMPLITUDE	S1	D1	760.0	n/a	bad	almost no light: below 0.1% of the typical channel intensity in most of the recording, no heartbeat
+S1_D17 760	NIRSCWAMPLITUDE	S1	D17	760.0	n/a	bad	too little light: below 1% of the typical channel intensity in most of the recording, no heartbeat
 S2_D1 760	NIRSCWAMPLITUDE	S2	D1	760.0	n/a	good	n/a
 S2_D2 760	NIRSCWAMPLITUDE	S2	D2	760.0	n/a	good	n/a
 S2_D17 760	NIRSCWAMPLITUDE	S2	D17	760.0	n/a	good	n/a
@@ -63,8 +63,8 @@ S23_D15 760	NIRSCWAMPLITUDE	S23	D15	760.0	n/a	good	n/a
 S23_D16 760	NIRSCWAMPLITUDE	S23	D16	760.0	n/a	good	n/a
 S24_D14 760	NIRSCWAMPLITUDE	S24	D14	760.0	n/a	good	n/a
 S24_D16 760	NIRSCWAMPLITUDE	S24	D16	760.0	n/a	good	n/a
-S1_D1 850	NIRSCWAMPLITUDE	S1	D1	850.0	n/a	good	n/a
-S1_D17 850	NIRSCWAMPLITUDE	S1	D17	850.0	n/a	good	n/a
+S1_D1 850	NIRSCWAMPLITUDE	S1	D1	850.0	n/a	bad	almost no light: below 0.1% of the typical channel intensity in most of the recording, no heartbeat
+S1_D17 850	NIRSCWAMPLITUDE	S1	D17	850.0	n/a	bad	too little light: below 1% of the typical channel intensity in most of the recording, no heartbeat
 S2_D1 850	NIRSCWAMPLITUDE	S2	D1	850.0	n/a	good	n/a
 S2_D2 850	NIRSCWAMPLITUDE	S2	D2	850.0	n/a	good	n/a
 S2_D17 850	NIRSCWAMPLITUDE	S2	D17	850.0	n/a	good	n/a
