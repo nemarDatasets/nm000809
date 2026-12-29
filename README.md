@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000809-blue)](https://doi.org/10.82901/nemar.nm000809)
+
 # fNIRS and demographic data for 3- to 9-month infants with congenital sensorineural hearing loss
 
 Raw resting-state functional near-infrared spectroscopy (fNIRS) recordings acquired during sleep in infants aged 3 to 9 months, with congenital sensorineural hearing loss (SNHL) or typical development (TD). This is a BIDS-NIRS conversion of the public Dryad release cited below.
